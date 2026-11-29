@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-11-29T09:03:11+09:00",
+  "updatedAt": "2026-11-29T15:06:47+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -8935,7 +8935,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cwm25mem27lnt"
   },
   {
    "id": "s-4yhdm5euzrw8hrcpxudi4ww0k",
@@ -8966,7 +8966,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt"
   },
   {
    "id": "s-4ytv1n33103848wg5nyl9kro4",
@@ -8997,7 +8997,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt"
   },
   {
    "id": "s-4ziiy3aasjo4n1tb3ebo2qmfo",
@@ -9028,7 +9028,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c623jg0g3nz7t"
   },
   {
    "id": "s-517yiaqo5ate11vb50dzqjxg4",
@@ -9061,7 +9061,7 @@ window.HUB = {
    "fav": [
     "tottenham-hotspur"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cm3egnvne1dyt"
   },
   {
    "id": "s-4y511icl4rh1gdodgh8yfyuj8",
@@ -9092,7 +9092,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
   },
   {
    "id": "s-52xqxvu7y7hc67mvhinj4cums",
