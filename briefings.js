@@ -7,6 +7,15 @@
 //  검사기(scripts/check-briefing.mjs --index)는 코드로 실행하지 않고 JSON으로 읽으며, 다른 내용이 섞이면 FAIL입니다.
 // ============================================================
 window.HUB_BRIEFINGS = [
+  { "date": "2026-12-01",
+    "files": {
+      "manchester-united": {
+        "file": "briefings/epl-news-2026-12-01-manchester-united.html", "count": 19, "team": 9,
+        "headline": "포체티노, 맨유에 '독성 멈추자' 호소…1월 이적 자금 확대 · 맨시티, 아스널전 판정 5건 Pro Ref에 항의 · 반 다이크, 더비 1-1에 '너무 엉성했다'" },
+      "tottenham-hotspur": {
+        "file": "briefings/epl-news-2026-12-01-tottenham-hotspur.html", "count": 17, "team": 7,
+        "headline": "매디슨 코너킥 직접 골, 토트넘 선덜랜드 2-0 완파 · 맨시티, 아스널전 판정 5건 Pro Ref에 항의 · 반 다이크, 더비 1-1에 '너무 엉성했다'" }
+    } },
   { "date": "2026-09-04",
     "files": {
       "manchester-united": {
