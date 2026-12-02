@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-01T23:51:11+09:00",
+  "updatedAt": "2026-12-02T17:31:03+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -84,6 +84,11 @@ window.HUB = {
    "short": "A Villa",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/aston-villa.7462c0d498.svg"
   },
+  "coventry-city": {
+   "name": "Coventry City",
+   "short": "Coventry",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/coventry-city.2b26ca0838.svg"
+  },
   "nottingham-forest": {
    "name": "Nottingham Forest",
    "short": "N Forest",
@@ -93,11 +98,6 @@ window.HUB = {
    "name": "Ipswich Town",
    "short": "Ipswich",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/ipswich-town.016f53d3e1.svg"
-  },
-  "coventry-city": {
-   "name": "Coventry City",
-   "short": "Coventry",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/coventry-city.2b26ca0838.svg"
   },
   "fulham": {
    "name": "Fulham",
@@ -9324,12 +9324,28 @@ window.HUB = {
     "name": "Ipswich Town",
     "short": "Ipswich"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "winner": "home",
    "scorers": {
-    "home": [],
+    "home": [
+     {
+      "name": "B. Thomas-Asante",
+      "times": [
+       "42'",
+       "88'"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
     "away": []
    },
    "mu": false,
@@ -9365,7 +9381,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt"
   },
   {
    "id": "s-53a27wjesgizejpszo91w3fo4",
@@ -9396,7 +9412,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c6z0k87elgj3t"
   },
   {
    "id": "s-53mk1jiw224x1ku63z2bp06j8",
@@ -9427,7 +9443,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t"
   },
   {
    "id": "s-53z04m6lha8l3b3g8jf19xes4",
@@ -9458,7 +9474,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
   },
   {
    "id": "s-51k68t843d19lpl1nszm2fs44",
@@ -9489,7 +9505,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c6x2wjl9m9y0t"
   },
   {
    "id": "s-51wjt0puoi72ifaitud1stslw",
@@ -9520,7 +9536,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c34gnwqjxje2t"
   },
   {
    "id": "s-528zl2icfwoc7korh1rbw9d04",
@@ -9551,7 +9567,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt"
   },
   {
    "id": "s-54bt4z6uy616ht0uuwwsierro",
@@ -9584,7 +9600,7 @@ window.HUB = {
    "fav": [
     "manchester-united"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t"
   },
   {
    "id": "s-54o6696j9950up6ebiks6ip78",
@@ -17883,6 +17899,30 @@ window.HUB = {
   },
   {
    "rank": 14,
+   "key": "coventry-city",
+   "name": "Coventry City",
+   "short": "Coventry",
+   "played": 13,
+   "won": 5,
+   "drawn": 0,
+   "lost": 8,
+   "gf": 15,
+   "ga": 24,
+   "gd": -9,
+   "points": 15,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "W",
+    "L",
+    "W"
+   ],
+   "zone": "",
+   "rankPrev": 14
+  },
+  {
+   "rank": 15,
    "key": "nottingham-forest",
    "name": "Nottingham Forest",
    "short": "N Forest",
@@ -17906,52 +17946,28 @@ window.HUB = {
    "rankPrev": 17
   },
   {
-   "rank": 15,
+   "rank": 16,
    "key": "ipswich-town",
    "name": "Ipswich Town",
    "short": "Ipswich",
-   "played": 12,
+   "played": 13,
    "won": 3,
    "drawn": 3,
-   "lost": 6,
+   "lost": 7,
    "gf": 17,
-   "ga": 24,
-   "gd": -7,
+   "ga": 26,
+   "gd": -9,
    "points": 12,
    "form": [
-    "L",
     "D",
     "D",
     "L",
     "L",
-    "D"
-   ],
-   "zone": "",
-   "rankPrev": 16
-  },
-  {
-   "rank": 16,
-   "key": "coventry-city",
-   "name": "Coventry City",
-   "short": "Coventry",
-   "played": 12,
-   "won": 4,
-   "drawn": 0,
-   "lost": 8,
-   "gf": 13,
-   "ga": 24,
-   "gd": -11,
-   "points": 12,
-   "form": [
-    "L",
-    "L",
-    "W",
-    "L",
-    "W",
+    "D",
     "L"
    ],
    "zone": "",
-   "rankPrev": 14
+   "rankPrev": 16
   },
   {
    "rank": 17,
@@ -18273,6 +18289,17 @@ window.HUB = {
   },
   {
    "rank": 20,
+   "name": "J. Rudoni",
+   "team": "coventry-city",
+   "teamShort": "Coventry",
+   "goals": 3,
+   "assists": 3,
+   "played": 13,
+   "minutes": 979,
+   "shots": 21
+  },
+  {
+   "rank": 20,
    "name": "M. Gibbs-White",
    "team": "nottingham-forest",
    "teamShort": "N Forest",
@@ -18328,17 +18355,6 @@ window.HUB = {
   },
   {
    "rank": 20,
-   "name": "J. Rudoni",
-   "team": "coventry-city",
-   "teamShort": "Coventry",
-   "goals": 3,
-   "assists": 2,
-   "played": 12,
-   "minutes": 890,
-   "shots": 18
-  },
-  {
-   "rank": 20,
    "name": "J. Strand Larsen",
    "team": "crystal-palace",
    "teamShort": "C Palace",
@@ -18350,17 +18366,6 @@ window.HUB = {
   },
   {
    "rank": 20,
-   "name": "Emersonn",
-   "team": "ipswich-town",
-   "teamShort": "Ipswich",
-   "goals": 3,
-   "assists": 1,
-   "played": 12,
-   "minutes": 751,
-   "shots": 20
-  },
-  {
-   "rank": 20,
    "name": "D. Szoboszlai",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -18369,6 +18374,17 @@ window.HUB = {
    "played": 10,
    "minutes": 754,
    "shots": 23
+  },
+  {
+   "rank": 20,
+   "name": "Emersonn",
+   "team": "ipswich-town",
+   "teamShort": "Ipswich",
+   "goals": 3,
+   "assists": 1,
+   "played": 13,
+   "minutes": 822,
+   "shots": 21
   },
   {
    "rank": 20,
@@ -18410,8 +18426,8 @@ window.HUB = {
    "teamShort": "Ipswich",
    "goals": 3,
    "assists": 1,
-   "played": 12,
-   "minutes": 1073,
+   "played": 13,
+   "minutes": 1163,
    "shots": 10
   },
   {
