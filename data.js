@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-03T22:07:51+09:00",
+  "updatedAt": "2026-12-04T09:08:34+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -16,7 +16,7 @@ window.HUB = {
   ],
   "matchweeks": 38,
   "source": "BBC Sport",
-  "currentMw": 13
+  "currentMw": 14
  },
  "teams": {
   "arsenal": {
@@ -54,6 +54,11 @@ window.HUB = {
    "short": "Leeds",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/leeds-united.6eb48daff9.svg"
   },
+  "tottenham-hotspur": {
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/tottenham-hotspur.f1c704ee3b.svg"
+  },
   "chelsea": {
    "name": "Chelsea",
    "short": "Chelsea",
@@ -68,11 +73,6 @@ window.HUB = {
    "name": "Hull City",
    "short": "Hull City",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/hull-city.7187a4b4b5.svg"
-  },
-  "tottenham-hotspur": {
-   "name": "Tottenham Hotspur",
-   "short": "Spurs",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/tottenham-hotspur.f1c704ee3b.svg"
   },
   "aston-villa": {
    "name": "Aston Villa",
@@ -94,15 +94,15 @@ window.HUB = {
    "short": "N Forest",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/nottingham-forest.f0fc0fc962.svg"
   },
-  "ipswich-town": {
-   "name": "Ipswich Town",
-   "short": "Ipswich",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/ipswich-town.016f53d3e1.svg"
-  },
   "fulham": {
    "name": "Fulham",
    "short": "Fulham",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/fulham.d16ec60bd3.svg"
+  },
+  "ipswich-town": {
+   "name": "Ipswich Town",
+   "short": "Ipswich",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/ipswich-town.016f53d3e1.svg"
   },
   "sunderland": {
    "name": "Sunderland",
@@ -9830,13 +9830,38 @@ window.HUB = {
     "name": "Fulham",
     "short": "Fulham"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "winner": "draw",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "L. Bergvall",
+      "times": [
+       "60'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "Rodrigo Muniz",
+      "times": [
+       "21'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [
@@ -17964,6 +17989,30 @@ window.HUB = {
   },
   {
    "rank": 8,
+   "key": "tottenham-hotspur",
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "played": 13,
+   "won": 5,
+   "drawn": 4,
+   "lost": 4,
+   "gf": 15,
+   "ga": 12,
+   "gd": 3,
+   "points": 19,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "D"
+   ],
+   "zone": "",
+   "rankPrev": 10
+  },
+  {
+   "rank": 9,
    "key": "chelsea",
    "name": "Chelsea",
    "short": "Chelsea",
@@ -17987,7 +18036,7 @@ window.HUB = {
    "rankPrev": 8
   },
   {
-   "rank": 9,
+   "rank": 10,
    "key": "newcastle-united",
    "name": "Newcastle United",
    "short": "Newcastle",
@@ -18011,7 +18060,7 @@ window.HUB = {
    "rankPrev": 13
   },
   {
-   "rank": 10,
+   "rank": 11,
    "key": "hull-city",
    "name": "Hull City",
    "short": "Hull City",
@@ -18033,30 +18082,6 @@ window.HUB = {
    ],
    "zone": "",
    "rankPrev": 11
-  },
-  {
-   "rank": 11,
-   "key": "tottenham-hotspur",
-   "name": "Tottenham Hotspur",
-   "short": "Spurs",
-   "played": 12,
-   "won": 5,
-   "drawn": 3,
-   "lost": 4,
-   "gf": 14,
-   "ga": 11,
-   "gd": 3,
-   "points": 18,
-   "form": [
-    "W",
-    "W",
-    "W",
-    "L",
-    "W",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 10
   },
   {
    "rank": 12,
@@ -18156,6 +18181,30 @@ window.HUB = {
   },
   {
    "rank": 16,
+   "key": "fulham",
+   "name": "Fulham",
+   "short": "Fulham",
+   "played": 13,
+   "won": 2,
+   "drawn": 6,
+   "lost": 5,
+   "gf": 13,
+   "ga": 16,
+   "gd": -3,
+   "points": 12,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "D",
+    "L",
+    "D"
+   ],
+   "zone": "",
+   "rankPrev": 15
+  },
+  {
+   "rank": 17,
    "key": "ipswich-town",
    "name": "Ipswich Town",
    "short": "Ipswich",
@@ -18177,30 +18226,6 @@ window.HUB = {
    ],
    "zone": "",
    "rankPrev": 16
-  },
-  {
-   "rank": 17,
-   "key": "fulham",
-   "name": "Fulham",
-   "short": "Fulham",
-   "played": 12,
-   "won": 2,
-   "drawn": 5,
-   "lost": 5,
-   "gf": 12,
-   "ga": 15,
-   "gd": -3,
-   "points": 11,
-   "form": [
-    "W",
-    "W",
-    "D",
-    "D",
-    "D",
-    "L"
-   ],
-   "zone": "",
-   "rankPrev": 15
   },
   {
    "rank": 18,
@@ -18465,6 +18490,17 @@ window.HUB = {
   },
   {
    "rank": 13,
+   "name": "Rodrigo Muniz",
+   "team": "fulham",
+   "teamShort": "Fulham",
+   "goals": 4,
+   "assists": 0,
+   "played": 11,
+   "minutes": 340,
+   "shots": 12
+  },
+  {
+   "rank": 13,
    "name": "N. Okafor",
    "team": "leeds-united",
    "teamShort": "Leeds",
@@ -18486,7 +18522,7 @@ window.HUB = {
    "shots": 26
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "F. Wirtz",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -18497,7 +18533,7 @@ window.HUB = {
    "shots": 31
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "M. Gibbs-White",
    "team": "nottingham-forest",
    "teamShort": "N Forest",
@@ -18508,7 +18544,7 @@ window.HUB = {
    "shots": 26
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "M. Belloumi",
    "team": "hull-city",
    "teamShort": "Hull City",
@@ -18519,7 +18555,7 @@ window.HUB = {
    "shots": 31
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "J. Rudoni",
    "team": "coventry-city",
    "teamShort": "Coventry",
@@ -18530,7 +18566,7 @@ window.HUB = {
    "shots": 21
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "C. Palmer",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -18541,7 +18577,7 @@ window.HUB = {
    "shots": 35
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "J. Kluivert",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -18552,7 +18588,7 @@ window.HUB = {
    "shots": 20
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "C. Kostoulas",
    "team": "brighton-and-hove-albion",
    "teamShort": "Brighton",
@@ -18563,7 +18599,7 @@ window.HUB = {
    "shots": 28
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Pedro Neto",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -18574,7 +18610,7 @@ window.HUB = {
    "shots": 21
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Víctor Muñoz",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -18585,7 +18621,7 @@ window.HUB = {
    "shots": 17
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "J. Strand Larsen",
    "team": "crystal-palace",
    "teamShort": "C Palace",
@@ -18596,7 +18632,7 @@ window.HUB = {
    "shots": 18
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Emersonn",
    "team": "ipswich-town",
    "teamShort": "Ipswich",
@@ -18607,7 +18643,7 @@ window.HUB = {
    "shots": 21
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "D. Szoboszlai",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -18618,7 +18654,7 @@ window.HUB = {
    "shots": 29
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "E. Le Fée",
    "team": "sunderland",
    "teamShort": "Sunderland",
@@ -18629,7 +18665,7 @@ window.HUB = {
    "shots": 20
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "M. Ødegaard",
    "team": "arsenal",
    "teamShort": "Arsenal",
@@ -18640,7 +18676,7 @@ window.HUB = {
    "shots": 19
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "K. Dewsbury-Hall",
    "team": "everton",
    "teamShort": "Everton",
@@ -18651,7 +18687,7 @@ window.HUB = {
    "shots": 31
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "L. Davis",
    "team": "ipswich-town",
    "teamShort": "Ipswich",
@@ -18662,7 +18698,7 @@ window.HUB = {
    "shots": 10
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "E. Emegha",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -18673,7 +18709,7 @@ window.HUB = {
    "shots": 8
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "J. Hinshelwood",
    "team": "brighton-and-hove-albion",
    "teamShort": "Brighton",
@@ -18684,18 +18720,7 @@ window.HUB = {
    "shots": 8
   },
   {
-   "rank": 20,
-   "name": "Rodrigo Muniz",
-   "team": "fulham",
-   "teamShort": "Fulham",
-   "goals": 3,
-   "assists": 0,
-   "played": 10,
-   "minutes": 269,
-   "shots": 11
-  },
-  {
-   "rank": 20,
+   "rank": 21,
    "name": "J. Maddison",
    "team": "tottenham-hotspur",
    "teamShort": "Spurs",
@@ -18706,7 +18731,7 @@ window.HUB = {
    "shots": 11
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Alysson",
    "team": "aston-villa",
    "teamShort": "A Villa",
@@ -18717,7 +18742,7 @@ window.HUB = {
    "shots": 11
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "B. Saka",
    "team": "arsenal",
    "teamShort": "Arsenal",
@@ -18728,7 +18753,7 @@ window.HUB = {
    "shots": 17
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "B. Brobbey",
    "team": "sunderland",
    "teamShort": "Sunderland",
@@ -18739,7 +18764,7 @@ window.HUB = {
    "shots": 17
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "E. Fernández",
    "team": "manchester-city",
    "teamShort": "Man City",
@@ -18750,7 +18775,7 @@ window.HUB = {
    "shots": 17
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Y. Ayari",
    "team": "brighton-and-hove-albion",
    "teamShort": "Brighton",
@@ -18761,7 +18786,7 @@ window.HUB = {
    "shots": 28
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "L. Delap",
    "team": "nottingham-forest",
    "teamShort": "N Forest",
@@ -18772,7 +18797,7 @@ window.HUB = {
    "shots": 30
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "V. Janelt",
    "team": "brentford",
    "teamShort": "Brentford",
