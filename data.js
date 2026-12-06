@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-06T09:58:31+09:00",
+  "updatedAt": "2026-12-06T15:19:17+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -10335,7 +10335,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cw808xpp5ejrt"
   },
   {
    "id": "s-57fn4z2q2jhbwena9qk8fg3ro",
@@ -10366,7 +10366,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c6pqr4nnlzwwt"
   },
   {
    "id": "s-584lckogb2y11cgn9r6svik9g",
@@ -10399,7 +10399,7 @@ window.HUB = {
    "fav": [
     "tottenham-hotspur"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
   },
   {
    "id": "s-622a296ckopqxonj3l17o9o2c",
