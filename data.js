@@ -1,11 +1,11 @@
 // ============================================================
 //  RED DEVILS HUB 데이터 — scripts/update-data.mjs 가 BBC Sport에서 생성합니다. 손으로 고치지 마세요.
-//  경기 404 · 순위표 20팀 · 득점 50명 (생성 시각은 meta.updatedAt)
+//  경기 404 · 순위표 20팀 · 득점 25명 (생성 시각은 meta.updatedAt)
 //  구조: SCHEMA.md
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-06T15:19:17+09:00",
+  "updatedAt": "2026-12-07T04:03:49+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -16,7 +16,7 @@ window.HUB = {
   ],
   "matchweeks": 38,
   "source": "BBC Sport",
-  "currentMw": 14
+  "currentMw": 15
  },
  "teams": {
   "arsenal": {
@@ -69,15 +69,15 @@ window.HUB = {
    "short": "Spurs",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/tottenham-hotspur.f1c704ee3b.svg"
   },
-  "newcastle-united": {
-   "name": "Newcastle United",
-   "short": "Newcastle",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/newcastle-united.f3dd81408e.svg"
-  },
   "aston-villa": {
    "name": "Aston Villa",
    "short": "A Villa",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/aston-villa.7462c0d498.svg"
+  },
+  "newcastle-united": {
+   "name": "Newcastle United",
+   "short": "Newcastle",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/newcastle-united.f3dd81408e.svg"
   },
   "everton": {
    "name": "Everton",
@@ -104,15 +104,15 @@ window.HUB = {
    "short": "Ipswich",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/ipswich-town.016f53d3e1.svg"
   },
-  "manchester-united": {
-   "name": "Manchester United",
-   "short": "Man Utd",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/manchester-united.80807495b5.svg"
-  },
   "sunderland": {
    "name": "Sunderland",
    "short": "Sunderland",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/sunderland.6fb24a6b29.svg"
+  },
+  "manchester-united": {
+   "name": "Manchester United",
+   "short": "Man Utd",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/manchester-united.80807495b5.svg"
   },
   "crystal-palace": {
    "name": "Crystal Palace",
@@ -10325,13 +10325,58 @@ window.HUB = {
     "name": "Fulham",
     "short": "Fulham"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "winner": "draw",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "T. Barry",
+      "times": [
+       "19'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "K. Dewsbury-Hall",
+      "times": [
+       "68'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "H. Larsson",
+      "times": [
+       "22'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "K. Tete",
+      "times": [
+       "82'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -10356,13 +10401,38 @@ window.HUB = {
     "name": "Sunderland",
     "short": "Sunderland"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "winner": "away",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "A. Dedić",
+      "times": [
+       "45'+7"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "T. Hume",
+      "times": [
+       "45'+5"
+      ],
+      "types": [
+       "pen"
+      ],
+      "type": "pen"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -10387,13 +10457,38 @@ window.HUB = {
     "name": "Arsenal",
     "short": "Arsenal"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "winner": "draw",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "M. Kudus",
+      "times": [
+       "37'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "Gabriel Magalhães",
+      "times": [
+       "74'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [
@@ -18042,18 +18137,18 @@ window.HUB = {
    "key": "arsenal",
    "name": "Arsenal",
    "short": "Arsenal",
-   "played": 13,
+   "played": 14,
    "won": 9,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 1,
-   "gf": 20,
-   "ga": 10,
+   "gf": 21,
+   "ga": 11,
    "gd": 10,
-   "points": 30,
+   "points": 31,
    "form": [
     "W",
     "W",
-    "W",
+    "D",
     "D",
     "D",
     "D"
@@ -18083,7 +18178,7 @@ window.HUB = {
     "D"
    ],
    "zone": "UEFA Champions League",
-   "rankPrev": 3
+   "rankPrev": 2
   },
   {
    "rank": 3,
@@ -18107,7 +18202,7 @@ window.HUB = {
     "L"
    ],
    "zone": "UEFA Champions League",
-   "rankPrev": 4
+   "rankPrev": 3
   },
   {
    "rank": 4,
@@ -18131,7 +18226,7 @@ window.HUB = {
     "D"
    ],
    "zone": "UEFA Champions League",
-   "rankPrev": 2
+   "rankPrev": 4
   },
   {
    "rank": 5,
@@ -18203,7 +18298,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 8
+   "rankPrev": 9
   },
   {
    "rank": 8,
@@ -18258,51 +18353,27 @@ window.HUB = {
    "key": "tottenham-hotspur",
    "name": "Tottenham Hotspur",
    "short": "Spurs",
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 4,
-   "gf": 15,
-   "ga": 12,
+   "gf": 16,
+   "ga": 13,
    "gd": 3,
-   "points": 19,
+   "points": 20,
    "form": [
-    "W",
     "W",
     "L",
     "W",
     "W",
+    "D",
     "D"
    ],
    "zone": "",
-   "rankPrev": 10
+   "rankPrev": 8
   },
   {
    "rank": 11,
-   "key": "newcastle-united",
-   "name": "Newcastle United",
-   "short": "Newcastle",
-   "played": 13,
-   "won": 5,
-   "drawn": 4,
-   "lost": 4,
-   "gf": 18,
-   "ga": 19,
-   "gd": -1,
-   "points": 19,
-   "form": [
-    "W",
-    "L",
-    "D",
-    "D",
-    "W",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 13
-  },
-  {
-   "rank": 12,
    "key": "aston-villa",
    "name": "Aston Villa",
    "short": "A Villa",
@@ -18326,28 +18397,52 @@ window.HUB = {
    "rankPrev": 12
   },
   {
+   "rank": 12,
+   "key": "newcastle-united",
+   "name": "Newcastle United",
+   "short": "Newcastle",
+   "played": 14,
+   "won": 5,
+   "drawn": 4,
+   "lost": 5,
+   "gf": 18,
+   "ga": 20,
+   "gd": -2,
+   "points": 19,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "W",
+    "L"
+   ],
+   "zone": "",
+   "rankPrev": 10
+  },
+  {
    "rank": 13,
    "key": "everton",
    "name": "Everton",
    "short": "Everton",
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 4,
-   "gf": 14,
-   "ga": 17,
+   "gf": 16,
+   "ga": 19,
    "gd": -3,
-   "points": 17,
+   "points": 18,
    "form": [
-    "L",
     "W",
     "W",
     "L",
     "D",
-    "L"
+    "L",
+    "D"
    ],
    "zone": "",
-   "rankPrev": 9
+   "rankPrev": 13
   },
   {
    "rank": 14,
@@ -18395,31 +18490,31 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 17
+   "rankPrev": 15
   },
   {
    "rank": 16,
    "key": "fulham",
    "name": "Fulham",
    "short": "Fulham",
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 5,
-   "gf": 13,
-   "ga": 16,
+   "gf": 15,
+   "ga": 18,
    "gd": -3,
-   "points": 12,
+   "points": 13,
    "form": [
-    "W",
     "D",
     "D",
     "D",
     "L",
+    "D",
     "D"
    ],
    "zone": "",
-   "rankPrev": 15
+   "rankPrev": 16
   },
   {
    "rank": 17,
@@ -18443,10 +18538,34 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 16
+   "rankPrev": 17
   },
   {
    "rank": 18,
+   "key": "sunderland",
+   "name": "Sunderland",
+   "short": "Sunderland",
+   "played": 14,
+   "won": 3,
+   "drawn": 3,
+   "lost": 8,
+   "gf": 10,
+   "ga": 21,
+   "gd": -11,
+   "points": 12,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "L",
+    "L",
+    "W"
+   ],
+   "zone": "Relegation",
+   "rankPrev": 18
+  },
+  {
+   "rank": 19,
    "key": "manchester-united",
    "name": "Manchester United",
    "short": "Man Utd",
@@ -18468,30 +18587,6 @@ window.HUB = {
    ],
    "zone": "Relegation",
    "rankPrev": 19
-  },
-  {
-   "rank": 19,
-   "key": "sunderland",
-   "name": "Sunderland",
-   "short": "Sunderland",
-   "played": 13,
-   "won": 2,
-   "drawn": 3,
-   "lost": 8,
-   "gf": 9,
-   "ga": 21,
-   "gd": -12,
-   "points": 9,
-   "form": [
-    "D",
-    "L",
-    "W",
-    "D",
-    "L",
-    "L"
-   ],
-   "zone": "Relegation",
-   "rankPrev": 18
   },
   {
    "rank": 20,
@@ -18543,6 +18638,17 @@ window.HUB = {
   },
   {
    "rank": 3,
+   "name": "T. Barry",
+   "team": "everton",
+   "teamShort": "Everton",
+   "goals": 7,
+   "assists": 2,
+   "played": 14,
+   "minutes": 1185,
+   "shots": 46
+  },
+  {
+   "rank": 3,
    "name": "A. Isak",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -18553,7 +18659,7 @@ window.HUB = {
    "shots": 36
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "Evanilson",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -18564,7 +18670,7 @@ window.HUB = {
    "shots": 35
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "O. McBurnie",
    "team": "hull-city",
    "teamShort": "Hull City",
@@ -18575,29 +18681,18 @@ window.HUB = {
    "shots": 17
   },
   {
-   "rank": 4,
-   "name": "T. Barry",
-   "team": "everton",
-   "teamShort": "Everton",
-   "goals": 6,
-   "assists": 2,
-   "played": 13,
-   "minutes": 1095,
-   "shots": 42
-  },
-  {
-   "rank": 4,
+   "rank": 5,
    "name": "H. Barnes",
    "team": "newcastle-united",
    "teamShort": "Newcastle",
    "goals": 6,
    "assists": 2,
-   "played": 13,
-   "minutes": 1156,
-   "shots": 31
+   "played": 14,
+   "minutes": 1246,
+   "shots": 35
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "N. Jackson",
    "team": "aston-villa",
    "teamShort": "A Villa",
@@ -18608,7 +18703,7 @@ window.HUB = {
    "shots": 33
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "M. Tavernier",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -18697,13 +18792,24 @@ window.HUB = {
   },
   {
    "rank": 14,
+   "name": "Rodrigo Muniz",
+   "team": "fulham",
+   "teamShort": "Fulham",
+   "goals": 4,
+   "assists": 1,
+   "played": 12,
+   "minutes": 430,
+   "shots": 15
+  },
+  {
+   "rank": 14,
    "name": "K. Havertz",
    "team": "arsenal",
    "teamShort": "Arsenal",
    "goals": 4,
    "assists": 1,
-   "played": 13,
-   "minutes": 920,
+   "played": 14,
+   "minutes": 981,
    "shots": 19
   },
   {
@@ -18730,6 +18836,17 @@ window.HUB = {
   },
   {
    "rank": 14,
+   "name": "K. Dewsbury-Hall",
+   "team": "everton",
+   "teamShort": "Everton",
+   "goals": 4,
+   "assists": 1,
+   "played": 14,
+   "minutes": 1232,
+   "shots": 35
+  },
+  {
+   "rank": 14,
    "name": "E. Emegha",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -18738,17 +18855,6 @@ window.HUB = {
    "played": 5,
    "minutes": 231,
    "shots": 11
-  },
-  {
-   "rank": 14,
-   "name": "Rodrigo Muniz",
-   "team": "fulham",
-   "teamShort": "Fulham",
-   "goals": 4,
-   "assists": 0,
-   "played": 11,
-   "minutes": 340,
-   "shots": 12
   },
   {
    "rank": 14,
@@ -18782,292 +18888,6 @@ window.HUB = {
    "played": 14,
    "minutes": 955,
    "shots": 26
-  },
-  {
-   "rank": 25,
-   "name": "F. Wirtz",
-   "team": "liverpool",
-   "teamShort": "Liverpool",
-   "goals": 3,
-   "assists": 5,
-   "played": 14,
-   "minutes": 1147,
-   "shots": 32
-  },
-  {
-   "rank": 25,
-   "name": "M. Gibbs-White",
-   "team": "nottingham-forest",
-   "teamShort": "N Forest",
-   "goals": 3,
-   "assists": 4,
-   "played": 13,
-   "minutes": 1170,
-   "shots": 29
-  },
-  {
-   "rank": 25,
-   "name": "Pedro Neto",
-   "team": "chelsea",
-   "teamShort": "Chelsea",
-   "goals": 3,
-   "assists": 3,
-   "played": 14,
-   "minutes": 1034,
-   "shots": 22
-  },
-  {
-   "rank": 25,
-   "name": "C. Palmer",
-   "team": "chelsea",
-   "teamShort": "Chelsea",
-   "goals": 3,
-   "assists": 3,
-   "played": 14,
-   "minutes": 1233,
-   "shots": 40
-  },
-  {
-   "rank": 25,
-   "name": "J. Kluivert",
-   "team": "afc-bournemouth",
-   "teamShort": "Bournemouth",
-   "goals": 3,
-   "assists": 2,
-   "played": 11,
-   "minutes": 714,
-   "shots": 24
-  },
-  {
-   "rank": 25,
-   "name": "C. Kostoulas",
-   "team": "brighton-and-hove-albion",
-   "teamShort": "Brighton",
-   "goals": 3,
-   "assists": 2,
-   "played": 14,
-   "minutes": 851,
-   "shots": 28
-  },
-  {
-   "rank": 25,
-   "name": "Matheus Cunha",
-   "team": "manchester-united",
-   "teamShort": "Man Utd",
-   "goals": 3,
-   "assists": 2,
-   "played": 14,
-   "minutes": 876,
-   "shots": 26
-  },
-  {
-   "rank": 25,
-   "name": "Igor Thiago",
-   "team": "brentford",
-   "teamShort": "Brentford",
-   "goals": 3,
-   "assists": 2,
-   "played": 11,
-   "minutes": 916,
-   "shots": 24
-  },
-  {
-   "rank": 25,
-   "name": "Yéremy Pino",
-   "team": "crystal-palace",
-   "teamShort": "C Palace",
-   "goals": 3,
-   "assists": 2,
-   "played": 13,
-   "minutes": 917,
-   "shots": 19
-  },
-  {
-   "rank": 25,
-   "name": "Víctor Muñoz",
-   "team": "liverpool",
-   "teamShort": "Liverpool",
-   "goals": 3,
-   "assists": 1,
-   "played": 13,
-   "minutes": 660,
-   "shots": 18
-  },
-  {
-   "rank": 25,
-   "name": "J. Strand Larsen",
-   "team": "crystal-palace",
-   "teamShort": "C Palace",
-   "goals": 3,
-   "assists": 1,
-   "played": 12,
-   "minutes": 719,
-   "shots": 18
-  },
-  {
-   "rank": 25,
-   "name": "Emersonn",
-   "team": "ipswich-town",
-   "teamShort": "Ipswich",
-   "goals": 3,
-   "assists": 1,
-   "played": 14,
-   "minutes": 897,
-   "shots": 22
-  },
-  {
-   "rank": 25,
-   "name": "D. Szoboszlai",
-   "team": "liverpool",
-   "teamShort": "Liverpool",
-   "goals": 3,
-   "assists": 1,
-   "played": 12,
-   "minutes": 933,
-   "shots": 33
-  },
-  {
-   "rank": 25,
-   "name": "E. Le Fée",
-   "team": "sunderland",
-   "teamShort": "Sunderland",
-   "goals": 3,
-   "assists": 1,
-   "played": 12,
-   "minutes": 1026,
-   "shots": 20
-  },
-  {
-   "rank": 25,
-   "name": "M. Ødegaard",
-   "team": "arsenal",
-   "teamShort": "Arsenal",
-   "goals": 3,
-   "assists": 1,
-   "played": 13,
-   "minutes": 1066,
-   "shots": 19
-  },
-  {
-   "rank": 25,
-   "name": "K. Dewsbury-Hall",
-   "team": "everton",
-   "teamShort": "Everton",
-   "goals": 3,
-   "assists": 1,
-   "played": 13,
-   "minutes": 1142,
-   "shots": 31
-  },
-  {
-   "rank": 25,
-   "name": "L. Davis",
-   "team": "ipswich-town",
-   "teamShort": "Ipswich",
-   "goals": 3,
-   "assists": 1,
-   "played": 14,
-   "minutes": 1253,
-   "shots": 11
-  },
-  {
-   "rank": 25,
-   "name": "J. Hinshelwood",
-   "team": "brighton-and-hove-albion",
-   "teamShort": "Brighton",
-   "goals": 3,
-   "assists": 0,
-   "played": 8,
-   "minutes": 272,
-   "shots": 8
-  },
-  {
-   "rank": 25,
-   "name": "J. Mateta",
-   "team": "crystal-palace",
-   "teamShort": "C Palace",
-   "goals": 3,
-   "assists": 0,
-   "played": 6,
-   "minutes": 314,
-   "shots": 11
-  },
-  {
-   "rank": 25,
-   "name": "J. Maddison",
-   "team": "tottenham-hotspur",
-   "teamShort": "Spurs",
-   "goals": 3,
-   "assists": 0,
-   "played": 8,
-   "minutes": 330,
-   "shots": 11
-  },
-  {
-   "rank": 25,
-   "name": "B. Saka",
-   "team": "arsenal",
-   "teamShort": "Arsenal",
-   "goals": 3,
-   "assists": 0,
-   "played": 7,
-   "minutes": 598,
-   "shots": 17
-  },
-  {
-   "rank": 25,
-   "name": "B. Brobbey",
-   "team": "sunderland",
-   "teamShort": "Sunderland",
-   "goals": 3,
-   "assists": 0,
-   "played": 8,
-   "minutes": 623,
-   "shots": 17
-  },
-  {
-   "rank": 25,
-   "name": "E. Fernández",
-   "team": "manchester-city",
-   "teamShort": "Man City",
-   "goals": 3,
-   "assists": 0,
-   "played": 13,
-   "minutes": 845,
-   "shots": 20
-  },
-  {
-   "rank": 25,
-   "name": "L. Delap",
-   "team": "nottingham-forest",
-   "teamShort": "N Forest",
-   "goals": 3,
-   "assists": 0,
-   "played": 12,
-   "minutes": 914,
-   "shots": 30
-  },
-  {
-   "rank": 25,
-   "name": "Y. Ayari",
-   "team": "brighton-and-hove-albion",
-   "teamShort": "Brighton",
-   "goals": 3,
-   "assists": 0,
-   "played": 13,
-   "minutes": 1003,
-   "shots": 32
-  },
-  {
-   "rank": 25,
-   "name": "V. Janelt",
-   "team": "brentford",
-   "teamShort": "Brentford",
-   "goals": 3,
-   "assists": 0,
-   "played": 13,
-   "minutes": 1152,
-   "shots": 6
   }
  ]
 };
