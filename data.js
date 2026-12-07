@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-07T10:12:24+09:00",
+  "updatedAt": "2026-12-07T15:47:50+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -10527,7 +10527,7 @@ window.HUB = {
    "fav": [
     "manchester-united"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t"
   },
   {
    "id": "s-59uetp1np8jwtpme47ah0vm6s",
