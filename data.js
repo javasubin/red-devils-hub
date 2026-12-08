@@ -1,11 +1,11 @@
 // ============================================================
 //  RED DEVILS HUB 데이터 — scripts/update-data.mjs 가 BBC Sport에서 생성합니다. 손으로 고치지 마세요.
-//  경기 404 · 순위표 20팀 · 득점 25명 (생성 시각은 meta.updatedAt)
+//  경기 406 · 순위표 20팀 · 득점 25명 (생성 시각은 meta.updatedAt)
 //  구조: SCHEMA.md
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-07T15:47:50+09:00",
+  "updatedAt": "2026-12-08T09:20:50+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -12398,6 +12398,72 @@ window.HUB = {
     "key": "newcastle-united",
     "name": "Newcastle United",
     "short": "Newcastle"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": true,
+   "fav": [
+    "manchester-united"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-8sqbu3mlco8mcmvc99j8wo00k",
+   "comp": "FAC",
+   "compName": "FA Cup",
+   "round": "3rd Round",
+   "mw": null,
+   "kickoff": "2027-01-09T15:00:00Z",
+   "dateUK": "2027-01-09",
+   "timeUK": "15:00",
+   "home": {
+    "key": "mansfield-town",
+    "name": "Mansfield Town",
+    "short": "Mansfield"
+   },
+   "away": {
+    "key": "tottenham-hotspur",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [
+    "tottenham-hotspur"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-tvw43uhx0mpsqzbn1gihha1g",
+   "comp": "FAC",
+   "compName": "FA Cup",
+   "round": "3rd Round",
+   "mw": null,
+   "kickoff": "2027-01-09T15:00:00Z",
+   "dateUK": "2027-01-09",
+   "timeUK": "15:00",
+   "home": {
+    "key": "chelsea",
+    "name": "Chelsea",
+    "short": "Chelsea"
+   },
+   "away": {
+    "key": "manchester-united",
+    "name": "Manchester United",
+    "short": "Man Utd"
    },
    "status": "pre",
    "statusText": "Scheduled",
