@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-11T23:00:35+09:00",
+  "updatedAt": "2026-12-12T12:58:06+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -10583,7 +10583,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cry861z31lp3t"
   },
   {
    "id": "s-5aj8rycv5qm3zq4llhgbl8t1w",
@@ -10614,7 +10614,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t"
   },
   {
    "id": "s-5avjp0mqmtga7d84s0w7tpct0",
@@ -10645,7 +10645,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt"
   },
   {
    "id": "s-5b7xfkutud1xra2vpbzayl4wk",
@@ -10676,7 +10676,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t"
   },
   {
    "id": "s-58gznr7rwmgnliua3iijo89hw",
@@ -12444,9 +12444,9 @@ window.HUB = {
    "compName": "FA Cup",
    "round": "3rd Round",
    "mw": null,
-   "kickoff": "2027-01-09T15:00:00Z",
-   "dateUK": "2027-01-09",
-   "timeUK": "15:00",
+   "kickoff": "2027-01-10T13:30:00Z",
+   "dateUK": "2027-01-10",
+   "timeUK": "13:30",
    "home": {
     "key": "mansfield-town",
     "name": "Mansfield Town",
@@ -12477,9 +12477,9 @@ window.HUB = {
    "compName": "FA Cup",
    "round": "3rd Round",
    "mw": null,
-   "kickoff": "2027-01-09T15:00:00Z",
-   "dateUK": "2027-01-09",
-   "timeUK": "15:00",
+   "kickoff": "2027-01-10T16:30:00Z",
+   "dateUK": "2027-01-10",
+   "timeUK": "16:30",
    "home": {
     "key": "chelsea",
     "name": "Chelsea",
