@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-13T11:34:43+09:00",
+  "updatedAt": "2026-12-13T21:06:46+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -10825,7 +10825,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt"
   },
   {
    "id": "s-58tbc0usxl6an1oh9cg1v53x0",
@@ -10856,7 +10856,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt"
   },
   {
    "id": "s-5bk5c0hvynox7fi45fjoazcwk",
@@ -10887,7 +10887,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/crgj3p18ydgvt"
   },
   {
    "id": "s-595pfbebhs2hjuzkcj7sx8a38",
@@ -10918,7 +10918,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt"
   },
   {
    "id": "s-59i0kxcmgwgrud4h9cfjwdedw",
@@ -10951,7 +10951,7 @@ window.HUB = {
    "fav": [
     "manchester-united"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"
   },
   {
    "id": "s-5a6t8wvxzcq8q9wrbowi0r11w",
