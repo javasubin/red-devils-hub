@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-14T11:21:12+09:00",
+  "updatedAt": "2026-12-14T21:56:45+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -11178,7 +11178,7 @@ window.HUB = {
    "fav": [
     "tottenham-hotspur"
    ],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet"
   },
   {
    "id": "s-5cl8cy4rbw4u9xs79uquqml1w",
