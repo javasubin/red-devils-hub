@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-14T21:56:45+09:00",
+  "updatedAt": "2026-12-15T17:19:33+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -16,7 +16,7 @@ window.HUB = {
   ],
   "matchweeks": 38,
   "source": "BBC Sport",
-  "currentMw": 15
+  "currentMw": 16
  },
  "teams": {
   "arsenal": {
@@ -44,6 +44,11 @@ window.HUB = {
    "short": "Brentford",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brentford.aa0256ca6b.svg"
   },
+  "hull-city": {
+   "name": "Hull City",
+   "short": "Hull City",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/hull-city.7187a4b4b5.svg"
+  },
   "leeds-united": {
    "name": "Leeds United",
    "short": "Leeds",
@@ -68,11 +73,6 @@ window.HUB = {
    "name": "Bournemouth",
    "short": "Bournemouth",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/afc-bournemouth.3e0ae7da8e.svg"
-  },
-  "hull-city": {
-   "name": "Hull City",
-   "short": "Hull City",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/hull-city.7187a4b4b5.svg"
   },
   "tottenham-hotspur": {
    "name": "Tottenham Hotspur",
@@ -11166,12 +11166,36 @@ window.HUB = {
     "name": "Tottenham Hotspur",
     "short": "Spurs"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "winner": "home",
    "scorers": {
-    "home": [],
+    "home": [
+     {
+      "name": "A. Kinský",
+      "times": [
+       "10'"
+      ],
+      "types": [
+       "og"
+      ],
+      "type": "og"
+     },
+     {
+      "name": "O. McBurnie",
+      "times": [
+       "21'"
+      ],
+      "types": [
+       "pen"
+      ],
+      "type": "pen"
+     }
+    ],
     "away": []
    },
    "mu": false,
@@ -18657,6 +18681,30 @@ window.HUB = {
   },
   {
    "rank": 6,
+   "key": "hull-city",
+   "name": "Hull City",
+   "short": "Hull City",
+   "played": 15,
+   "won": 6,
+   "drawn": 6,
+   "lost": 3,
+   "gf": 21,
+   "ga": 14,
+   "gd": 7,
+   "points": 24,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "D",
+    "W",
+    "W"
+   ],
+   "zone": "",
+   "rankPrev": 9
+  },
+  {
+   "rank": 7,
    "key": "leeds-united",
    "name": "Leeds United",
    "short": "Leeds",
@@ -18680,7 +18728,7 @@ window.HUB = {
    "rankPrev": 5
   },
   {
-   "rank": 7,
+   "rank": 8,
    "key": "chelsea",
    "name": "Chelsea",
    "short": "Chelsea",
@@ -18704,7 +18752,7 @@ window.HUB = {
    "rankPrev": 7
   },
   {
-   "rank": 8,
+   "rank": 9,
    "key": "aston-villa",
    "name": "Aston Villa",
    "short": "A Villa",
@@ -18728,7 +18776,7 @@ window.HUB = {
    "rankPrev": 11
   },
   {
-   "rank": 9,
+   "rank": 10,
    "key": "newcastle-united",
    "name": "Newcastle United",
    "short": "Newcastle",
@@ -18752,7 +18800,7 @@ window.HUB = {
    "rankPrev": 12
   },
   {
-   "rank": 10,
+   "rank": 11,
    "key": "afc-bournemouth",
    "name": "Bournemouth",
    "short": "Bournemouth",
@@ -18776,49 +18824,25 @@ window.HUB = {
    "rankPrev": 8
   },
   {
-   "rank": 11,
-   "key": "hull-city",
-   "name": "Hull City",
-   "short": "Hull City",
-   "played": 14,
-   "won": 5,
-   "drawn": 6,
-   "lost": 3,
-   "gf": 19,
-   "ga": 14,
-   "gd": 5,
-   "points": 21,
-   "form": [
-    "D",
-    "L",
-    "W",
-    "W",
-    "D",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 9
-  },
-  {
    "rank": 12,
    "key": "tottenham-hotspur",
    "name": "Tottenham Hotspur",
    "short": "Spurs",
-   "played": 14,
+   "played": 15,
    "won": 5,
    "drawn": 5,
-   "lost": 4,
+   "lost": 5,
    "gf": 16,
-   "ga": 13,
-   "gd": 3,
+   "ga": 15,
+   "gd": 1,
    "points": 20,
    "form": [
-    "W",
     "L",
     "W",
     "W",
     "D",
-    "D"
+    "D",
+    "L"
    ],
    "zone": "",
    "rankPrev": 10
@@ -19052,6 +19076,17 @@ window.HUB = {
   },
   {
    "rank": 4,
+   "name": "O. McBurnie",
+   "team": "hull-city",
+   "teamShort": "Hull City",
+   "goals": 7,
+   "assists": 3,
+   "played": 14,
+   "minutes": 1208,
+   "shots": 21
+  },
+  {
+   "rank": 4,
    "name": "T. Barry",
    "team": "everton",
    "teamShort": "Everton",
@@ -19073,7 +19108,7 @@ window.HUB = {
    "shots": 38
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Evanilson",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -19084,18 +19119,7 @@ window.HUB = {
    "shots": 36
   },
   {
-   "rank": 6,
-   "name": "O. McBurnie",
-   "team": "hull-city",
-   "teamShort": "Hull City",
-   "goals": 6,
-   "assists": 3,
-   "played": 13,
-   "minutes": 1152,
-   "shots": 17
-  },
-  {
-   "rank": 6,
+   "rank": 7,
    "name": "H. Barnes",
    "team": "newcastle-united",
    "teamShort": "Newcastle",
@@ -19106,7 +19130,7 @@ window.HUB = {
    "shots": 36
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "M. Rogers",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -19117,7 +19141,7 @@ window.HUB = {
    "shots": 38
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "M. Tavernier",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -19128,7 +19152,7 @@ window.HUB = {
    "shots": 30
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Alysson",
    "team": "aston-villa",
    "teamShort": "A Villa",
@@ -19244,9 +19268,9 @@ window.HUB = {
    "teamShort": "Hull City",
    "goals": 4,
    "assists": 3,
-   "played": 13,
-   "minutes": 966,
-   "shots": 32
+   "played": 14,
+   "minutes": 988,
+   "shots": 34
   },
   {
    "rank": 21,
