@@ -1,11 +1,11 @@
 // ============================================================
 //  RED DEVILS HUB 데이터 — scripts/update-data.mjs 가 BBC Sport에서 생성합니다. 손으로 고치지 마세요.
-//  경기 406 · 순위표 20팀 · 득점 30명 (생성 시각은 meta.updatedAt)
+//  경기 406 · 순위표 20팀 · 득점 31명 (생성 시각은 meta.updatedAt)
 //  구조: SCHEMA.md
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-20T04:20:08+09:00",
+  "updatedAt": "2026-12-20T07:26:44+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -11493,13 +11493,13 @@ window.HUB = {
     "name": "Tottenham Hotspur",
     "short": "Spurs"
    },
-   "status": "live",
-   "statusText": "90'+3",
+   "status": "post",
+   "statusText": "FT",
    "score": {
     "home": 2,
     "away": 1
    },
-   "winner": null,
+   "winner": "home",
    "scorers": {
     "home": [
      {
@@ -18795,14 +18795,14 @@ window.HUB = {
    "points": 29,
    "form": [
     "W",
-    "W",
     "D",
     "W",
     "L",
-    "D"
+    "D",
+    "W"
    ],
    "zone": "UEFA Champions League",
-   "rankPrev": 4
+   "rankPrev": 3
   },
   {
    "rank": 4,
@@ -18826,7 +18826,7 @@ window.HUB = {
     "W"
    ],
    "zone": "UEFA Champions League",
-   "rankPrev": 3
+   "rankPrev": 4
   },
   {
    "rank": 5,
@@ -18850,7 +18850,7 @@ window.HUB = {
     "W"
    ],
    "zone": "UEFA Europa League",
-   "rankPrev": 7
+   "rankPrev": 5
   },
   {
    "rank": 6,
@@ -18874,7 +18874,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 5
+   "rankPrev": 6
   },
   {
    "rank": 7,
@@ -18898,7 +18898,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 10
+   "rankPrev": 12
   },
   {
    "rank": 8,
@@ -18922,7 +18922,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 6
+   "rankPrev": 9
   },
   {
    "rank": 9,
@@ -18946,7 +18946,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 8
+   "rankPrev": 7
   },
   {
    "rank": 10,
@@ -18970,7 +18970,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 11
+   "rankPrev": 8
   },
   {
    "rank": 11,
@@ -18994,7 +18994,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 9
+   "rankPrev": 11
   },
   {
    "rank": 12,
@@ -19010,15 +19010,15 @@ window.HUB = {
    "gd": 0,
    "points": 20,
    "form": [
+    "W",
+    "W",
+    "D",
+    "D",
     "L",
-    "W",
-    "W",
-    "D",
-    "D",
     "L"
    ],
    "zone": "",
-   "rankPrev": 12
+   "rankPrev": 10
   },
   {
    "rank": 13,
@@ -19066,7 +19066,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 15
+   "rankPrev": 14
   },
   {
    "rank": 15,
@@ -19090,7 +19090,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 14
+   "rankPrev": 15
   },
   {
    "rank": 16,
@@ -19138,7 +19138,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 17
+   "rankPrev": 18
   },
   {
    "rank": 18,
@@ -19162,7 +19162,7 @@ window.HUB = {
     "L"
    ],
    "zone": "Relegation",
-   "rankPrev": 18
+   "rankPrev": 17
   },
   {
    "rank": 19,
@@ -19219,14 +19219,25 @@ window.HUB = {
    "name": "E. Haaland",
    "team": "manchester-city",
    "teamShort": "Man City",
-   "goals": 13,
+   "goals": 15,
    "assists": 0,
-   "played": 15,
-   "minutes": 1340,
-   "shots": 54
+   "played": 16,
+   "minutes": 1430,
+   "shots": 59
   },
   {
    "rank": 2,
+   "name": "D. Calvert-Lewin",
+   "team": "leeds-united",
+   "teamShort": "Leeds",
+   "goals": 10,
+   "assists": 1,
+   "played": 16,
+   "minutes": 1392,
+   "shots": 38
+  },
+  {
+   "rank": 3,
    "name": "N. Jackson",
    "team": "aston-villa",
    "teamShort": "A Villa",
@@ -19237,18 +19248,18 @@ window.HUB = {
    "shots": 37
   },
   {
-   "rank": 3,
-   "name": "D. Calvert-Lewin",
-   "team": "leeds-united",
-   "teamShort": "Leeds",
+   "rank": 4,
+   "name": "H. Barnes",
+   "team": "newcastle-united",
+   "teamShort": "Newcastle",
    "goals": 8,
-   "assists": 1,
-   "played": 15,
-   "minutes": 1303,
-   "shots": 33
+   "assists": 3,
+   "played": 16,
+   "minutes": 1412,
+   "shots": 41
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "O. McBurnie",
    "team": "hull-city",
    "teamShort": "Hull City",
@@ -19259,7 +19270,7 @@ window.HUB = {
    "shots": 21
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "T. Barry",
    "team": "everton",
    "teamShort": "Everton",
@@ -19270,40 +19281,29 @@ window.HUB = {
    "shots": 46
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "A. Isak",
    "team": "liverpool",
    "teamShort": "Liverpool",
    "goals": 7,
    "assists": 0,
-   "played": 14,
-   "minutes": 1159,
-   "shots": 38
+   "played": 15,
+   "minutes": 1236,
+   "shots": 42
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Evanilson",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
    "goals": 6,
    "assists": 5,
-   "played": 15,
-   "minutes": 1258,
-   "shots": 36
+   "played": 16,
+   "minutes": 1323,
+   "shots": 37
   },
   {
-   "rank": 7,
-   "name": "H. Barnes",
-   "team": "newcastle-united",
-   "teamShort": "Newcastle",
-   "goals": 6,
-   "assists": 2,
-   "played": 15,
-   "minutes": 1322,
-   "shots": 36
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "name": "M. Rogers",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -19314,18 +19314,18 @@ window.HUB = {
    "shots": 38
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "M. Tavernier",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
    "goals": 6,
    "assists": 1,
-   "played": 15,
-   "minutes": 1201,
-   "shots": 30
+   "played": 16,
+   "minutes": 1282,
+   "shots": 33
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Alysson",
    "team": "aston-villa",
    "teamShort": "A Villa",
@@ -19375,9 +19375,9 @@ window.HUB = {
    "teamShort": "Man City",
    "goals": 5,
    "assists": 2,
-   "played": 12,
-   "minutes": 606,
-   "shots": 20
+   "played": 13,
+   "minutes": 689,
+   "shots": 22
   },
   {
    "rank": 12,
@@ -19389,17 +19389,6 @@ window.HUB = {
    "played": 15,
    "minutes": 1063,
    "shots": 21
-  },
-  {
-   "rank": 12,
-   "name": "K. Lewis-Potter",
-   "team": "brentford",
-   "teamShort": "Brentford",
-   "goals": 5,
-   "assists": 1,
-   "played": 15,
-   "minutes": 1166,
-   "shots": 30
   },
   {
    "rank": 12,
@@ -19425,6 +19414,17 @@ window.HUB = {
   },
   {
    "rank": 12,
+   "name": "K. Lewis-Potter",
+   "team": "brentford",
+   "teamShort": "Brentford",
+   "goals": 5,
+   "assists": 1,
+   "played": 16,
+   "minutes": 1229,
+   "shots": 33
+  },
+  {
+   "rank": 12,
    "name": "J. Mateta",
    "team": "crystal-palace",
    "teamShort": "C Palace",
@@ -19441,9 +19441,9 @@ window.HUB = {
    "teamShort": "Hull City",
    "goals": 4,
    "assists": 3,
-   "played": 14,
-   "minutes": 988,
-   "shots": 34
+   "played": 15,
+   "minutes": 1078,
+   "shots": 38
   },
   {
    "rank": 21,
@@ -19452,8 +19452,8 @@ window.HUB = {
    "teamShort": "Coventry",
    "goals": 4,
    "assists": 3,
-   "played": 15,
-   "minutes": 1159,
+   "played": 16,
+   "minutes": 1223,
    "shots": 26
   },
   {
@@ -19485,9 +19485,9 @@ window.HUB = {
    "teamShort": "Fulham",
    "goals": 4,
    "assists": 1,
-   "played": 13,
-   "minutes": 520,
-   "shots": 19
+   "played": 14,
+   "minutes": 588,
+   "shots": 20
   },
   {
    "rank": 21,
@@ -19513,6 +19513,17 @@ window.HUB = {
   },
   {
    "rank": 21,
+   "name": "J. Maddison",
+   "team": "tottenham-hotspur",
+   "teamShort": "Spurs",
+   "goals": 4,
+   "assists": 0,
+   "played": 11,
+   "minutes": 571,
+   "shots": 18
+  },
+  {
+   "rank": 21,
    "name": "N. Okafor",
    "team": "leeds-united",
    "teamShort": "Leeds",
@@ -19524,17 +19535,6 @@ window.HUB = {
   },
   {
    "rank": 21,
-   "name": "K. Schade",
-   "team": "brentford",
-   "teamShort": "Brentford",
-   "goals": 4,
-   "assists": 0,
-   "played": 15,
-   "minutes": 984,
-   "shots": 27
-  },
-  {
-   "rank": 21,
    "name": "L. Delap",
    "team": "nottingham-forest",
    "teamShort": "N Forest",
@@ -19543,6 +19543,17 @@ window.HUB = {
    "played": 13,
    "minutes": 998,
    "shots": 32
+  },
+  {
+   "rank": 21,
+   "name": "K. Schade",
+   "team": "brentford",
+   "teamShort": "Brentford",
+   "goals": 4,
+   "assists": 0,
+   "played": 16,
+   "minutes": 1011,
+   "shots": 28
   }
  ]
 };
