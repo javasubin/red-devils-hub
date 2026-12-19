@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-20T00:41:44+09:00",
+  "updatedAt": "2026-12-20T04:20:08+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -29,35 +29,35 @@ window.HUB = {
    "short": "Man City",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/manchester-city.30c4b22e90.svg"
   },
-  "brighton-and-hove-albion": {
-   "name": "Brighton & Hove Albion",
-   "short": "Brighton",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brighton-and-hove-albion.4522a78440.svg"
-  },
   "liverpool": {
    "name": "Liverpool",
    "short": "Liverpool",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/liverpool.34999937ef.svg"
   },
-  "brentford": {
-   "name": "Brentford",
-   "short": "Brentford",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brentford.aa0256ca6b.svg"
-  },
-  "hull-city": {
-   "name": "Hull City",
-   "short": "Hull City",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/hull-city.7187a4b4b5.svg"
+  "brighton-and-hove-albion": {
+   "name": "Brighton & Hove Albion",
+   "short": "Brighton",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brighton-and-hove-albion.4522a78440.svg"
   },
   "leeds-united": {
    "name": "Leeds United",
    "short": "Leeds",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/leeds-united.6eb48daff9.svg"
   },
+  "brentford": {
+   "name": "Brentford",
+   "short": "Brentford",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brentford.aa0256ca6b.svg"
+  },
   "newcastle-united": {
    "name": "Newcastle United",
    "short": "Newcastle",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/newcastle-united.f3dd81408e.svg"
+  },
+  "hull-city": {
+   "name": "Hull City",
+   "short": "Hull City",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/hull-city.7187a4b4b5.svg"
   },
   "chelsea": {
    "name": "Chelsea",
@@ -11311,16 +11311,38 @@ window.HUB = {
     "name": "Coventry City",
     "short": "Coventry"
    },
-   "status": "live",
-   "statusText": "41'",
+   "status": "post",
+   "statusText": "FT",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
-   "winner": null,
+   "winner": "draw",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "António Silva",
+      "times": [
+       "45'+1"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "T. Sakamoto",
+      "times": [
+       "89'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -11345,16 +11367,50 @@ window.HUB = {
     "name": "Fulham",
     "short": "Fulham"
    },
-   "status": "live",
-   "statusText": "41'",
+   "status": "post",
+   "statusText": "FT",
    "score": {
-    "home": 0,
+    "home": 3,
     "away": 0
    },
-   "winner": null,
+   "winner": "home",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "D. Calvert-Lewin",
+      "times": [
+       "78'",
+       "90'+2"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "D. James",
+      "times": [
+       "86'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "A. Robinson",
+      "times": [
+       "45'+3"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -11379,16 +11435,40 @@ window.HUB = {
     "name": "Hull City",
     "short": "Hull City"
    },
-   "status": "live",
-   "statusText": "40'",
+   "status": "post",
+   "statusText": "FT",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 1
    },
-   "winner": null,
+   "winner": "home",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "E. Haaland",
+      "times": [
+       "42'",
+       "76'"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "I. Ansah",
+      "times": [
+       "86'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -11413,13 +11493,40 @@ window.HUB = {
     "name": "Tottenham Hotspur",
     "short": "Spurs"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
+   "status": "live",
+   "statusText": "90'+3",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "winner": null,
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "C. Gakpo",
+      "times": [
+       "37'",
+       "83'"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "J. Maddison",
+      "times": [
+       "55'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [
@@ -18655,26 +18762,50 @@ window.HUB = {
    "name": "Manchester City",
    "short": "Man City",
    "played": 16,
-   "won": 8,
-   "drawn": 5,
+   "won": 9,
+   "drawn": 4,
    "lost": 3,
-   "gf": 30,
-   "ga": 20,
-   "gd": 10,
-   "points": 29,
+   "gf": 32,
+   "ga": 21,
+   "gd": 11,
+   "points": 31,
    "form": [
-    "L",
     "D",
     "D",
     "W",
     "D",
-    "D"
+    "D",
+    "W"
    ],
    "zone": "UEFA Champions League",
    "rankPrev": 2
   },
   {
    "rank": 3,
+   "key": "liverpool",
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "played": 16,
+   "won": 8,
+   "drawn": 5,
+   "lost": 3,
+   "gf": 23,
+   "ga": 16,
+   "gd": 7,
+   "points": 29,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "W",
+    "L",
+    "D"
+   ],
+   "zone": "UEFA Champions League",
+   "rankPrev": 4
+  },
+  {
+   "rank": 4,
    "key": "brighton-and-hove-albion",
    "name": "Brighton & Hove Albion",
    "short": "Brighton",
@@ -18698,31 +18829,31 @@ window.HUB = {
    "rankPrev": 3
   },
   {
-   "rank": 4,
-   "key": "liverpool",
-   "name": "Liverpool",
-   "short": "Liverpool",
-   "played": 15,
+   "rank": 5,
+   "key": "leeds-united",
+   "name": "Leeds United",
+   "short": "Leeds",
+   "played": 16,
    "won": 7,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 3,
-   "gf": 21,
-   "ga": 15,
-   "gd": 6,
-   "points": 26,
+   "gf": 22,
+   "ga": 12,
+   "gd": 10,
+   "points": 27,
    "form": [
     "W",
     "W",
-    "D",
-    "W",
     "L",
-    "D"
+    "W",
+    "D",
+    "W"
    ],
-   "zone": "UEFA Champions League",
-   "rankPrev": 4
+   "zone": "UEFA Europa League",
+   "rankPrev": 7
   },
   {
-   "rank": 5,
+   "rank": 6,
    "key": "brentford",
    "name": "Brentford",
    "short": "Brentford",
@@ -18742,59 +18873,11 @@ window.HUB = {
     "W",
     "L"
    ],
-   "zone": "UEFA Europa League",
+   "zone": "",
    "rankPrev": 5
   },
   {
-   "rank": 6,
-   "key": "hull-city",
-   "name": "Hull City",
-   "short": "Hull City",
-   "played": 16,
-   "won": 6,
-   "drawn": 7,
-   "lost": 3,
-   "gf": 21,
-   "ga": 14,
-   "gd": 7,
-   "points": 25,
-   "form": [
-    "L",
-    "W",
-    "W",
-    "D",
-    "W",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 6
-  },
-  {
    "rank": 7,
-   "key": "leeds-united",
-   "name": "Leeds United",
-   "short": "Leeds",
-   "played": 16,
-   "won": 6,
-   "drawn": 7,
-   "lost": 3,
-   "gf": 19,
-   "ga": 12,
-   "gd": 7,
-   "points": 25,
-   "form": [
-    "W",
-    "W",
-    "W",
-    "L",
-    "W",
-    "D"
-   ],
-   "zone": "",
-   "rankPrev": 7
-  },
-  {
-   "rank": 8,
    "key": "newcastle-united",
    "name": "Newcastle United",
    "short": "Newcastle",
@@ -18816,6 +18899,30 @@ window.HUB = {
    ],
    "zone": "",
    "rankPrev": 10
+  },
+  {
+   "rank": 8,
+   "key": "hull-city",
+   "name": "Hull City",
+   "short": "Hull City",
+   "played": 16,
+   "won": 6,
+   "drawn": 6,
+   "lost": 4,
+   "gf": 22,
+   "ga": 16,
+   "gd": 6,
+   "points": 24,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "W",
+    "W",
+    "L"
+   ],
+   "zone": "",
+   "rankPrev": 6
   },
   {
    "rank": 9,
@@ -18850,17 +18957,17 @@ window.HUB = {
    "won": 6,
    "drawn": 5,
    "lost": 5,
-   "gf": 21,
-   "ga": 21,
+   "gf": 22,
+   "ga": 22,
    "gd": 0,
    "points": 23,
    "form": [
     "W",
     "W",
-    "W",
     "D",
     "L",
-    "L"
+    "L",
+    "D"
    ],
    "zone": "",
    "rankPrev": 11
@@ -18894,13 +19001,13 @@ window.HUB = {
    "key": "tottenham-hotspur",
    "name": "Tottenham Hotspur",
    "short": "Spurs",
-   "played": 15,
+   "played": 16,
    "won": 5,
    "drawn": 5,
-   "lost": 5,
-   "gf": 16,
-   "ga": 15,
-   "gd": 1,
+   "lost": 6,
+   "gf": 17,
+   "ga": 17,
+   "gd": 0,
    "points": 20,
    "form": [
     "L",
@@ -18946,17 +19053,17 @@ window.HUB = {
    "won": 5,
    "drawn": 1,
    "lost": 10,
-   "gf": 16,
-   "ga": 33,
+   "gf": 17,
+   "ga": 34,
    "gd": -17,
    "points": 16,
    "form": [
-    "L",
     "W",
     "L",
     "W",
     "L",
-    "L"
+    "L",
+    "D"
    ],
    "zone": "",
    "rankPrev": 15
@@ -18992,18 +19099,18 @@ window.HUB = {
    "short": "Fulham",
    "played": 16,
    "won": 2,
-   "drawn": 8,
-   "lost": 6,
+   "drawn": 7,
+   "lost": 7,
    "gf": 15,
-   "ga": 20,
-   "gd": -5,
-   "points": 14,
+   "ga": 23,
+   "gd": -8,
+   "points": 13,
    "form": [
-    "D",
     "D",
     "L",
     "D",
     "D",
+    "L",
     "L"
    ],
    "zone": "",
