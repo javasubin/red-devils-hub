@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-20T12:58:55+09:00",
+  "updatedAt": "2026-12-21T00:57:34+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -29,15 +29,15 @@ window.HUB = {
    "short": "Man City",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/manchester-city.30c4b22e90.svg"
   },
-  "liverpool": {
-   "name": "Liverpool",
-   "short": "Liverpool",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/liverpool.34999937ef.svg"
-  },
   "brighton-and-hove-albion": {
    "name": "Brighton & Hove Albion",
    "short": "Brighton",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brighton-and-hove-albion.4522a78440.svg"
+  },
+  "liverpool": {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/liverpool.34999937ef.svg"
   },
   "leeds-united": {
    "name": "Leeds United",
@@ -79,6 +79,11 @@ window.HUB = {
    "short": "Spurs",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/tottenham-hotspur.f1c704ee3b.svg"
   },
+  "nottingham-forest": {
+   "name": "Nottingham Forest",
+   "short": "N Forest",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/nottingham-forest.f0fc0fc962.svg"
+  },
   "everton": {
    "name": "Everton",
    "short": "Everton",
@@ -89,20 +94,20 @@ window.HUB = {
    "short": "Coventry",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/coventry-city.2b26ca0838.svg"
   },
-  "nottingham-forest": {
-   "name": "Nottingham Forest",
-   "short": "N Forest",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/nottingham-forest.f0fc0fc962.svg"
+  "sunderland": {
+   "name": "Sunderland",
+   "short": "Sunderland",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/sunderland.6fb24a6b29.svg"
   },
   "fulham": {
    "name": "Fulham",
    "short": "Fulham",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/fulham.d16ec60bd3.svg"
   },
-  "sunderland": {
-   "name": "Sunderland",
-   "short": "Sunderland",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/sunderland.6fb24a6b29.svg"
+  "crystal-palace": {
+   "name": "Crystal Palace",
+   "short": "C Palace",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/crystal-palace.9e5ab01a7b.svg"
   },
   "ipswich-town": {
    "name": "Ipswich Town",
@@ -113,11 +118,6 @@ window.HUB = {
    "name": "Manchester United",
    "short": "Man Utd",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/manchester-united.80807495b5.svg"
-  },
-  "crystal-palace": {
-   "name": "Crystal Palace",
-   "short": "C Palace",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/crystal-palace.9e5ab01a7b.svg"
   }
  },
  "fixtures": [
@@ -11553,12 +11553,48 @@ window.HUB = {
     "name": "Ipswich Town",
     "short": "Ipswich"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "winner": "home",
    "scorers": {
-    "home": [],
+    "home": [
+     {
+      "name": "D. Gómez",
+      "times": [
+       "36'",
+       "59'"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "P. Groß",
+      "times": [
+       "68'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "Y. Minteh",
+      "times": [
+       "82'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
     "away": []
    },
    "mu": false,
@@ -11584,13 +11620,48 @@ window.HUB = {
     "name": "Everton",
     "short": "Everton"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
+   "status": "live",
+   "statusText": "90'+4",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "winner": null,
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "D. Ndoye",
+      "times": [
+       "42'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "L. Delap",
+      "times": [
+       "60'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "H. Armstrong",
+      "times": [
+       "75'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -11615,13 +11686,50 @@ window.HUB = {
     "name": "Crystal Palace",
     "short": "C Palace"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "winner": "draw",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "N. Mukiele",
+      "times": [
+       "54'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "K. Danso",
+      "times": [
+       "90'+5"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "D. Osorio",
+      "times": [
+       "18'",
+       "45'+3"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -18782,6 +18890,30 @@ window.HUB = {
   },
   {
    "rank": 3,
+   "key": "brighton-and-hove-albion",
+   "name": "Brighton & Hove Albion",
+   "short": "Brighton",
+   "played": 16,
+   "won": 9,
+   "drawn": 3,
+   "lost": 4,
+   "gf": 32,
+   "ga": 11,
+   "gd": 21,
+   "points": 30,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "D",
+    "W",
+    "W"
+   ],
+   "zone": "UEFA Champions League",
+   "rankPrev": 4
+  },
+  {
+   "rank": 4,
    "key": "liverpool",
    "name": "Liverpool",
    "short": "Liverpool",
@@ -18803,30 +18935,6 @@ window.HUB = {
    ],
    "zone": "UEFA Champions League",
    "rankPrev": 3
-  },
-  {
-   "rank": 4,
-   "key": "brighton-and-hove-albion",
-   "name": "Brighton & Hove Albion",
-   "short": "Brighton",
-   "played": 15,
-   "won": 8,
-   "drawn": 3,
-   "lost": 4,
-   "gf": 28,
-   "ga": 11,
-   "gd": 17,
-   "points": 27,
-   "form": [
-    "W",
-    "L",
-    "L",
-    "D",
-    "D",
-    "W"
-   ],
-   "zone": "UEFA Champions League",
-   "rankPrev": 4
   },
   {
    "rank": 5,
@@ -18898,7 +19006,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 12
+   "rankPrev": 7
   },
   {
    "rank": 8,
@@ -18922,7 +19030,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 9
+   "rankPrev": 8
   },
   {
    "rank": 9,
@@ -18946,7 +19054,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 7
+   "rankPrev": 9
   },
   {
    "rank": 10,
@@ -18970,7 +19078,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 8
+   "rankPrev": 10
   },
   {
    "rank": 11,
@@ -19018,20 +19126,44 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 10
+   "rankPrev": 12
   },
   {
    "rank": 13,
-   "key": "everton",
-   "name": "Everton",
-   "short": "Everton",
-   "played": 15,
+   "key": "nottingham-forest",
+   "name": "Nottingham Forest",
+   "short": "N Forest",
+   "played": 16,
    "won": 4,
    "drawn": 6,
-   "lost": 5,
+   "lost": 6,
    "gf": 17,
    "ga": 21,
    "gd": -4,
+   "points": 18,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "D",
+    "D",
+    "D"
+   ],
+   "zone": "",
+   "rankPrev": 15
+  },
+  {
+   "rank": 14,
+   "key": "everton",
+   "name": "Everton",
+   "short": "Everton",
+   "played": 16,
+   "won": 4,
+   "drawn": 6,
+   "lost": 6,
+   "gf": 18,
+   "ga": 23,
+   "gd": -5,
    "points": 18,
    "form": [
     "W",
@@ -19045,7 +19177,7 @@ window.HUB = {
    "rankPrev": 13
   },
   {
-   "rank": 14,
+   "rank": 15,
    "key": "coventry-city",
    "name": "Coventry City",
    "short": "Coventry",
@@ -19069,31 +19201,31 @@ window.HUB = {
    "rankPrev": 14
   },
   {
-   "rank": 15,
-   "key": "nottingham-forest",
-   "name": "Nottingham Forest",
-   "short": "N Forest",
-   "played": 15,
+   "rank": 16,
+   "key": "sunderland",
+   "name": "Sunderland",
+   "short": "Sunderland",
+   "played": 16,
    "won": 3,
-   "drawn": 6,
-   "lost": 6,
-   "gf": 15,
-   "ga": 20,
-   "gd": -5,
-   "points": 15,
+   "drawn": 5,
+   "lost": 8,
+   "gf": 14,
+   "ga": 25,
+   "gd": -11,
+   "points": 14,
    "form": [
     "W",
+    "D",
+    "L",
     "L",
     "W",
-    "D",
-    "D",
     "D"
    ],
    "zone": "",
-   "rankPrev": 15
+   "rankPrev": 17
   },
   {
-   "rank": 16,
+   "rank": 17,
    "key": "fulham",
    "name": "Fulham",
    "short": "Fulham",
@@ -19117,55 +19249,55 @@ window.HUB = {
    "rankPrev": 16
   },
   {
-   "rank": 17,
-   "key": "sunderland",
-   "name": "Sunderland",
-   "short": "Sunderland",
-   "played": 15,
-   "won": 3,
-   "drawn": 4,
-   "lost": 8,
-   "gf": 12,
-   "ga": 23,
-   "gd": -11,
-   "points": 13,
-   "form": [
-    "W",
-    "D",
-    "L",
-    "L",
-    "W",
-    "D"
-   ],
-   "zone": "",
-   "rankPrev": 18
-  },
-  {
    "rank": 18,
-   "key": "ipswich-town",
-   "name": "Ipswich Town",
-   "short": "Ipswich",
-   "played": 15,
+   "key": "crystal-palace",
+   "name": "Crystal Palace",
+   "short": "C Palace",
+   "played": 16,
    "won": 3,
    "drawn": 3,
-   "lost": 9,
-   "gf": 18,
-   "ga": 31,
-   "gd": -13,
+   "lost": 10,
+   "gf": 22,
+   "ga": 38,
+   "gd": -16,
    "points": 12,
    "form": [
     "L",
     "L",
+    "L",
+    "L",
     "D",
+    "W"
+   ],
+   "zone": "Relegation",
+   "rankPrev": 20
+  },
+  {
+   "rank": 19,
+   "key": "ipswich-town",
+   "name": "Ipswich Town",
+   "short": "Ipswich",
+   "played": 16,
+   "won": 3,
+   "drawn": 3,
+   "lost": 10,
+   "gf": 18,
+   "ga": 35,
+   "gd": -17,
+   "points": 12,
+   "form": [
+    "L",
+    "D",
+    "L",
     "L",
     "L",
     "L"
    ],
    "zone": "Relegation",
-   "rankPrev": 17
+   "rankPrev": 18
   },
   {
-   "rank": 19,
+   "rank": 20,
    "key": "manchester-united",
    "name": "Manchester United",
    "short": "Man Utd",
@@ -19187,30 +19319,6 @@ window.HUB = {
    ],
    "zone": "Relegation",
    "rankPrev": 19
-  },
-  {
-   "rank": 20,
-   "key": "crystal-palace",
-   "name": "Crystal Palace",
-   "short": "C Palace",
-   "played": 15,
-   "won": 3,
-   "drawn": 2,
-   "lost": 10,
-   "gf": 20,
-   "ga": 36,
-   "gd": -16,
-   "points": 11,
-   "form": [
-    "L",
-    "L",
-    "L",
-    "L",
-    "D",
-    "W"
-   ],
-   "zone": "Relegation",
-   "rankPrev": 20
   }
  ],
  "scorers": [
