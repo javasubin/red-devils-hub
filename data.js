@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-21T08:06:24+09:00",
+  "updatedAt": "2026-12-21T13:29:50+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -11844,7 +11844,7 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
+   "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
   },
   {
    "id": "s-5ffrow0svll0h4kpb0z4e347o",
