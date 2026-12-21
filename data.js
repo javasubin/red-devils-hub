@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-21T13:29:50+09:00",
+  "updatedAt": "2026-12-22T05:04:31+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -64,15 +64,15 @@ window.HUB = {
    "short": "Chelsea",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/chelsea.b96b403b5f.svg"
   },
-  "afc-bournemouth": {
-   "name": "Bournemouth",
-   "short": "Bournemouth",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/afc-bournemouth.3e0ae7da8e.svg"
-  },
   "aston-villa": {
    "name": "Aston Villa",
    "short": "A Villa",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/aston-villa.7462c0d498.svg"
+  },
+  "afc-bournemouth": {
+   "name": "Bournemouth",
+   "short": "Bournemouth",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/afc-bournemouth.3e0ae7da8e.svg"
   },
   "tottenham-hotspur": {
    "name": "Tottenham Hotspur",
@@ -11834,9 +11834,12 @@ window.HUB = {
     "name": "Aston Villa",
     "short": "A Villa"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
+   "status": "live",
+   "statusText": "4'",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "winner": null,
    "scorers": {
     "home": [],
@@ -19084,14 +19087,14 @@ window.HUB = {
    "key": "chelsea",
    "name": "Chelsea",
    "short": "Chelsea",
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 6,
    "gf": 30,
    "ga": 27,
    "gd": 3,
-   "points": 23,
+   "points": 24,
    "form": [
     "L",
     "L",
@@ -19105,6 +19108,30 @@ window.HUB = {
   },
   {
    "rank": 10,
+   "key": "aston-villa",
+   "name": "Aston Villa",
+   "short": "A Villa",
+   "played": 16,
+   "won": 5,
+   "drawn": 8,
+   "lost": 3,
+   "gf": 27,
+   "ga": 23,
+   "gd": 4,
+   "points": 23,
+   "form": [
+    "D",
+    "D",
+    "D",
+    "W",
+    "D",
+    "W"
+   ],
+   "zone": "",
+   "rankPrev": 9
+  },
+  {
+   "rank": 11,
    "key": "afc-bournemouth",
    "name": "Bournemouth",
    "short": "Bournemouth",
@@ -19126,30 +19153,6 @@ window.HUB = {
    ],
    "zone": "",
    "rankPrev": 11
-  },
-  {
-   "rank": 11,
-   "key": "aston-villa",
-   "name": "Aston Villa",
-   "short": "A Villa",
-   "played": 15,
-   "won": 5,
-   "drawn": 7,
-   "lost": 3,
-   "gf": 27,
-   "ga": 23,
-   "gd": 4,
-   "points": 22,
-   "form": [
-    "D",
-    "D",
-    "D",
-    "W",
-    "D",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 9
   },
   {
    "rank": 12,
