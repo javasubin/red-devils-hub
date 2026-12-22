@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-22T14:52:09+09:00",
+  "updatedAt": "2026-12-23T02:51:11+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -14203,23 +14203,23 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-63nj2mo931v0gvj9e8fov2rdg",
+   "id": "s-65qgawyjflq9pgbkzy1fhxl3o",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
+   "kickoff": "2027-02-05T20:00:00Z",
+   "dateUK": "2027-02-05",
+   "timeUK": "20:00",
    "home": {
-    "key": "arsenal",
-    "name": "Arsenal",
-    "short": "Arsenal"
+    "key": "leeds-united",
+    "name": "Leeds United",
+    "short": "Leeds"
    },
    "away": {
-    "key": "liverpool",
-    "name": "Liverpool",
-    "short": "Liverpool"
+    "key": "afc-bournemouth",
+    "name": "Bournemouth",
+    "short": "Bournemouth"
    },
    "status": "pre",
    "statusText": "Scheduled",
@@ -14231,6 +14231,39 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-65e4rkucmcqd4uywoy7pof2fo",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 24,
+   "kickoff": "2027-02-06T12:30:00Z",
+   "dateUK": "2027-02-06",
+   "timeUK": "12:30",
+   "home": {
+    "key": "ipswich-town",
+    "name": "Ipswich Town",
+    "short": "Ipswich"
+   },
+   "away": {
+    "key": "tottenham-hotspur",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [
+    "tottenham-hotspur"
+   ],
    "url": null
   },
   {
@@ -14296,165 +14329,6 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-64osr842364mt3ayod78t3tp0",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
-   "home": {
-    "key": "everton",
-    "name": "Everton",
-    "short": "Everton"
-   },
-   "away": {
-    "key": "newcastle-united",
-    "name": "Newcastle United",
-    "short": "Newcastle"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-651pws1xn97k08d9cvmyf3f2s",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
-   "home": {
-    "key": "fulham",
-    "name": "Fulham",
-    "short": "Fulham"
-   },
-   "away": {
-    "key": "manchester-city",
-    "name": "Manchester City",
-    "short": "Man City"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-65e4rkucmcqd4uywoy7pof2fo",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
-   "home": {
-    "key": "ipswich-town",
-    "name": "Ipswich Town",
-    "short": "Ipswich"
-   },
-   "away": {
-    "key": "tottenham-hotspur",
-    "name": "Tottenham Hotspur",
-    "short": "Spurs"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [
-    "tottenham-hotspur"
-   ],
-   "url": null
-  },
-  {
-   "id": "s-65qgawyjflq9pgbkzy1fhxl3o",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
-   "home": {
-    "key": "leeds-united",
-    "name": "Leeds United",
-    "short": "Leeds"
-   },
-   "away": {
-    "key": "afc-bournemouth",
-    "name": "Bournemouth",
-    "short": "Bournemouth"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-662tr5phnpgvhalpq9wodtgk4",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "dateUK": "2027-02-06",
-   "timeUK": "15:00",
-   "home": {
-    "key": "manchester-united",
-    "name": "Manchester United",
-    "short": "Man Utd"
-   },
-   "away": {
-    "key": "chelsea",
-    "name": "Chelsea",
-    "short": "Chelsea"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": true,
-   "fav": [
-    "manchester-united"
-   ],
-   "url": null
-  },
-  {
    "id": "s-66fv7dy6i3ms28j6effupsaok",
    "comp": "PL",
    "compName": "Premier League",
@@ -14517,14 +14391,140 @@ window.HUB = {
    "url": null
   },
   {
+   "id": "s-662tr5phnpgvhalpq9wodtgk4",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 24,
+   "kickoff": "2027-02-06T17:30:00Z",
+   "dateUK": "2027-02-06",
+   "timeUK": "17:30",
+   "home": {
+    "key": "manchester-united",
+    "name": "Manchester United",
+    "short": "Man Utd"
+   },
+   "away": {
+    "key": "chelsea",
+    "name": "Chelsea",
+    "short": "Chelsea"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": true,
+   "fav": [
+    "manchester-united"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-64osr842364mt3ayod78t3tp0",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 24,
+   "kickoff": "2027-02-07T14:00:00Z",
+   "dateUK": "2027-02-07",
+   "timeUK": "14:00",
+   "home": {
+    "key": "everton",
+    "name": "Everton",
+    "short": "Everton"
+   },
+   "away": {
+    "key": "newcastle-united",
+    "name": "Newcastle United",
+    "short": "Newcastle"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-651pws1xn97k08d9cvmyf3f2s",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 24,
+   "kickoff": "2027-02-07T14:00:00Z",
+   "dateUK": "2027-02-07",
+   "timeUK": "14:00",
+   "home": {
+    "key": "fulham",
+    "name": "Fulham",
+    "short": "Fulham"
+   },
+   "away": {
+    "key": "manchester-city",
+    "name": "Manchester City",
+    "short": "Man City"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-63nj2mo931v0gvj9e8fov2rdg",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 24,
+   "kickoff": "2027-02-07T16:30:00Z",
+   "dateUK": "2027-02-07",
+   "timeUK": "16:30",
+   "home": {
+    "key": "arsenal",
+    "name": "Arsenal",
+    "short": "Arsenal"
+   },
+   "away": {
+    "key": "liverpool",
+    "name": "Liverpool",
+    "short": "Liverpool"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
    "id": "s-674hvoc1ts3ahu1xmj9gidw5w",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "kickoff": "2027-02-09T19:30:00Z",
+   "dateUK": "2027-02-09",
+   "timeUK": "19:30",
    "home": {
     "key": "aston-villa",
     "name": "Aston Villa",
@@ -14548,45 +14548,14 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-67gram4bh84jvrlomkui8k4yc",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
-   "home": {
-    "key": "coventry-city",
-    "name": "Coventry City",
-    "short": "Coventry"
-   },
-   "away": {
-    "key": "liverpool",
-    "name": "Liverpool",
-    "short": "Liverpool"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
    "id": "s-67t0lg1g4k9lpsrbavd6ex3is",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "kickoff": "2027-02-09T19:30:00Z",
+   "dateUK": "2027-02-09",
+   "timeUK": "19:30",
    "home": {
     "key": "crystal-palace",
     "name": "Crystal Palace",
@@ -14610,14 +14579,109 @@ window.HUB = {
    "url": null
   },
   {
+   "id": "s-68tvu5582kl9g70am7svamnf8",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 25,
+   "kickoff": "2027-02-09T19:30:00Z",
+   "dateUK": "2027-02-09",
+   "timeUK": "19:30",
+   "home": {
+    "key": "hull-city",
+    "name": "Hull City",
+    "short": "Hull City"
+   },
+   "away": {
+    "key": "sunderland",
+    "name": "Sunderland",
+    "short": "Sunderland"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-69iryxlmawpa29t1r3m6hz9xw",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 25,
+   "kickoff": "2027-02-09T20:15:00Z",
+   "dateUK": "2027-02-09",
+   "timeUK": "20:15",
+   "home": {
+    "key": "manchester-united",
+    "name": "Manchester United",
+    "short": "Man Utd"
+   },
+   "away": {
+    "key": "brighton-and-hove-albion",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": true,
+   "fav": [
+    "manchester-united"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-67gram4bh84jvrlomkui8k4yc",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 25,
+   "kickoff": "2027-02-10T19:30:00Z",
+   "dateUK": "2027-02-10",
+   "timeUK": "19:30",
+   "home": {
+    "key": "coventry-city",
+    "name": "Coventry City",
+    "short": "Coventry"
+   },
+   "away": {
+    "key": "liverpool",
+    "name": "Liverpool",
+    "short": "Liverpool"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
    "id": "s-685bw2ag5w7u7del6dj5e62vo",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T19:30:00Z",
    "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "timeUK": "19:30",
    "home": {
     "key": "everton",
     "name": "Everton",
@@ -14646,9 +14710,9 @@ window.HUB = {
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T19:30:00Z",
    "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "timeUK": "19:30",
    "home": {
     "key": "fulham",
     "name": "Fulham",
@@ -14672,109 +14736,14 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-68tvu5582kl9g70am7svamnf8",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
-   "home": {
-    "key": "hull-city",
-    "name": "Hull City",
-    "short": "Hull City"
-   },
-   "away": {
-    "key": "sunderland",
-    "name": "Sunderland",
-    "short": "Sunderland"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-696bj8gr0c5tywtidoqy0u0ic",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
-   "home": {
-    "key": "ipswich-town",
-    "name": "Ipswich Town",
-    "short": "Ipswich"
-   },
-   "away": {
-    "key": "arsenal",
-    "name": "Arsenal",
-    "short": "Arsenal"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-69iryxlmawpa29t1r3m6hz9xw",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "dateUK": "2027-02-10",
-   "timeUK": "20:00",
-   "home": {
-    "key": "manchester-united",
-    "name": "Manchester United",
-    "short": "Man Utd"
-   },
-   "away": {
-    "key": "brighton-and-hove-albion",
-    "name": "Brighton & Hove Albion",
-    "short": "Brighton"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": true,
-   "fav": [
-    "manchester-united"
-   ],
-   "url": null
-  },
-  {
    "id": "s-69v532fohagrsyczc8mkse0ic",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T19:30:00Z",
    "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "timeUK": "19:30",
    "home": {
     "key": "newcastle-united",
     "name": "Newcastle United",
@@ -14803,9 +14772,9 @@ window.HUB = {
    "compName": "Premier League",
    "round": null,
    "mw": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T20:15:00Z",
    "dateUK": "2027-02-10",
-   "timeUK": "20:00",
+   "timeUK": "20:15",
    "home": {
     "key": "tottenham-hotspur",
     "name": "Tottenham Hotspur",
@@ -14831,23 +14800,23 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-6ajzycn2pkkhvp4pyx4zksh78",
+   "id": "s-696bj8gr0c5tywtidoqy0u0ic",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
-   "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "dateUK": "2027-02-20",
-   "timeUK": "15:00",
+   "mw": 25,
+   "kickoff": "2027-02-11T20:00:00Z",
+   "dateUK": "2027-02-11",
+   "timeUK": "20:00",
    "home": {
-    "key": "afc-bournemouth",
-    "name": "Bournemouth",
-    "short": "Bournemouth"
+    "key": "ipswich-town",
+    "name": "Ipswich Town",
+    "short": "Ipswich"
    },
    "away": {
-    "key": "crystal-palace",
-    "name": "Crystal Palace",
-    "short": "C Palace"
+    "key": "arsenal",
+    "name": "Arsenal",
+    "short": "Arsenal"
    },
    "status": "pre",
    "statusText": "Scheduled",
@@ -14867,9 +14836,9 @@ window.HUB = {
    "compName": "Premier League",
    "round": null,
    "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
+   "kickoff": "2027-02-20T12:30:00Z",
    "dateUK": "2027-02-20",
-   "timeUK": "15:00",
+   "timeUK": "12:30",
    "home": {
     "key": "arsenal",
     "name": "Arsenal",
@@ -14879,6 +14848,37 @@ window.HUB = {
     "key": "fulham",
     "name": "Fulham",
     "short": "Fulham"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-6ajzycn2pkkhvp4pyx4zksh78",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 26,
+   "kickoff": "2027-02-20T15:00:00Z",
+   "dateUK": "2027-02-20",
+   "timeUK": "15:00",
+   "home": {
+    "key": "afc-bournemouth",
+    "name": "Bournemouth",
+    "short": "Bournemouth"
+   },
+   "away": {
+    "key": "crystal-palace",
+    "name": "Crystal Palace",
+    "short": "C Palace"
    },
    "status": "pre",
    "statusText": "Scheduled",
@@ -14921,39 +14921,6 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-6blskl9iet9oghswkswsi7qxg",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "dateUK": "2027-02-20",
-   "timeUK": "15:00",
-   "home": {
-    "key": "brighton-and-hove-albion",
-    "name": "Brighton & Hove Albion",
-    "short": "Brighton"
-   },
-   "away": {
-    "key": "tottenham-hotspur",
-    "name": "Tottenham Hotspur",
-    "short": "Spurs"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [
-    "tottenham-hotspur"
-   ],
    "url": null
   },
   {
@@ -15019,101 +14986,6 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-6cn25yf0d2vzth4xis8g8i904",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "dateUK": "2027-02-20",
-   "timeUK": "15:00",
-   "home": {
-    "key": "liverpool",
-    "name": "Liverpool",
-    "short": "Liverpool"
-   },
-   "away": {
-    "key": "hull-city",
-    "name": "Hull City",
-    "short": "Hull City"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-6czkhghx3q0avmkf671rtvi1g",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "dateUK": "2027-02-20",
-   "timeUK": "15:00",
-   "home": {
-    "key": "manchester-city",
-    "name": "Manchester City",
-    "short": "Man City"
-   },
-   "away": {
-    "key": "newcastle-united",
-    "name": "Newcastle United",
-    "short": "Newcastle"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-6dbx5paf752ghopq7bppbzuvo",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "dateUK": "2027-02-20",
-   "timeUK": "15:00",
-   "home": {
-    "key": "nottingham-forest",
-    "name": "Nottingham Forest",
-    "short": "N Forest"
-   },
-   "away": {
-    "key": "manchester-united",
-    "name": "Manchester United",
-    "short": "Man Utd"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": true,
-   "fav": [
-    "manchester-united"
-   ],
-   "url": null
-  },
-  {
    "id": "s-6do6mvq7xx1ngah6h1vomsmc4",
    "comp": "PL",
    "compName": "Premier League",
@@ -15145,23 +15017,182 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-6e0pypc4arhl3ajte777qjbbo",
+   "id": "s-6czkhghx3q0avmkf671rtvi1g",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 26,
+   "kickoff": "2027-02-20T17:30:00Z",
+   "dateUK": "2027-02-20",
+   "timeUK": "17:30",
+   "home": {
+    "key": "manchester-city",
+    "name": "Manchester City",
+    "short": "Man City"
+   },
+   "away": {
+    "key": "newcastle-united",
+    "name": "Newcastle United",
+    "short": "Newcastle"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-6cn25yf0d2vzth4xis8g8i904",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 26,
+   "kickoff": "2027-02-21T14:00:00Z",
+   "dateUK": "2027-02-21",
+   "timeUK": "14:00",
+   "home": {
+    "key": "liverpool",
+    "name": "Liverpool",
+    "short": "Liverpool"
+   },
+   "away": {
+    "key": "hull-city",
+    "name": "Hull City",
+    "short": "Hull City"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-6dbx5paf752ghopq7bppbzuvo",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 26,
+   "kickoff": "2027-02-21T16:30:00Z",
+   "dateUK": "2027-02-21",
+   "timeUK": "16:30",
+   "home": {
+    "key": "nottingham-forest",
+    "name": "Nottingham Forest",
+    "short": "N Forest"
+   },
+   "away": {
+    "key": "manchester-united",
+    "name": "Manchester United",
+    "short": "Man Utd"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": true,
+   "fav": [
+    "manchester-united"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-6blskl9iet9oghswkswsi7qxg",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 26,
+   "kickoff": "2027-02-22T20:00:00Z",
+   "dateUK": "2027-02-22",
+   "timeUK": "20:00",
+   "home": {
+    "key": "brighton-and-hove-albion",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton"
+   },
+   "away": {
+    "key": "tottenham-hotspur",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [
+    "tottenham-hotspur"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-6felkmhyvjhfg5cqon7cx4f10",
    "comp": "PL",
    "compName": "Premier League",
    "round": null,
    "mw": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "dateUK": "2027-02-27",
-   "timeUK": "15:00",
+   "kickoff": "2027-02-26T20:00:00Z",
+   "dateUK": "2027-02-26",
+   "timeUK": "20:00",
    "home": {
-    "key": "aston-villa",
-    "name": "Aston Villa",
-    "short": "A Villa"
+    "key": "fulham",
+    "name": "Fulham",
+    "short": "Fulham"
    },
    "away": {
-    "key": "chelsea",
-    "name": "Chelsea",
-    "short": "Chelsea"
+    "key": "leeds-united",
+    "name": "Leeds United",
+    "short": "Leeds"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-6fr0ganj9xnfmtdduhc98gtn8",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 27,
+   "kickoff": "2027-02-27T12:30:00Z",
+   "dateUK": "2027-02-27",
+   "timeUK": "12:30",
+   "home": {
+    "key": "hull-city",
+    "name": "Hull City",
+    "short": "Hull City"
+   },
+   "away": {
+    "key": "manchester-city",
+    "name": "Manchester City",
+    "short": "Man City"
    },
    "status": "pre",
    "statusText": "Scheduled",
@@ -15269,68 +15300,6 @@ window.HUB = {
    "url": null
   },
   {
-   "id": "s-6felkmhyvjhfg5cqon7cx4f10",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "dateUK": "2027-02-27",
-   "timeUK": "15:00",
-   "home": {
-    "key": "fulham",
-    "name": "Fulham",
-    "short": "Fulham"
-   },
-   "away": {
-    "key": "leeds-united",
-    "name": "Leeds United",
-    "short": "Leeds"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-6fr0ganj9xnfmtdduhc98gtn8",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "dateUK": "2027-02-27",
-   "timeUK": "15:00",
-   "home": {
-    "key": "hull-city",
-    "name": "Hull City",
-    "short": "Hull City"
-   },
-   "away": {
-    "key": "manchester-city",
-    "name": "Manchester City",
-    "short": "Man City"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": false,
-   "fav": [],
-   "url": null
-  },
-  {
    "id": "s-6g3jh0eoli11oh0p0kskxycr8",
    "comp": "PL",
    "compName": "Premier League",
@@ -15359,39 +15328,6 @@ window.HUB = {
    },
    "mu": false,
    "fav": [],
-   "url": null
-  },
-  {
-   "id": "s-6gfw7jruiwgiiu8qrwmij6wpg",
-   "comp": "PL",
-   "compName": "Premier League",
-   "round": null,
-   "mw": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "dateUK": "2027-02-27",
-   "timeUK": "15:00",
-   "home": {
-    "key": "manchester-united",
-    "name": "Manchester United",
-    "short": "Man Utd"
-   },
-   "away": {
-    "key": "arsenal",
-    "name": "Arsenal",
-    "short": "Arsenal"
-   },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
-   "scorers": {
-    "home": [],
-    "away": []
-   },
-   "mu": true,
-   "fav": [
-    "manchester-united"
-   ],
    "url": null
   },
   {
@@ -15431,9 +15367,9 @@ window.HUB = {
    "compName": "Premier League",
    "round": null,
    "mw": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
+   "kickoff": "2027-02-27T17:30:00Z",
    "dateUK": "2027-02-27",
-   "timeUK": "15:00",
+   "timeUK": "17:30",
    "home": {
     "key": "tottenham-hotspur",
     "name": "Tottenham Hotspur",
@@ -15455,6 +15391,70 @@ window.HUB = {
    "mu": false,
    "fav": [
     "tottenham-hotspur"
+   ],
+   "url": null
+  },
+  {
+   "id": "s-6e0pypc4arhl3ajte777qjbbo",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 27,
+   "kickoff": "2027-02-28T14:00:00Z",
+   "dateUK": "2027-02-28",
+   "timeUK": "14:00",
+   "home": {
+    "key": "aston-villa",
+    "name": "Aston Villa",
+    "short": "A Villa"
+   },
+   "away": {
+    "key": "chelsea",
+    "name": "Chelsea",
+    "short": "Chelsea"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": false,
+   "fav": [],
+   "url": null
+  },
+  {
+   "id": "s-6gfw7jruiwgiiu8qrwmij6wpg",
+   "comp": "PL",
+   "compName": "Premier League",
+   "round": null,
+   "mw": 27,
+   "kickoff": "2027-02-28T16:30:00Z",
+   "dateUK": "2027-02-28",
+   "timeUK": "16:30",
+   "home": {
+    "key": "manchester-united",
+    "name": "Manchester United",
+    "short": "Man Utd"
+   },
+   "away": {
+    "key": "arsenal",
+    "name": "Arsenal",
+    "short": "Arsenal"
+   },
+   "status": "pre",
+   "statusText": "Scheduled",
+   "score": null,
+   "winner": null,
+   "scorers": {
+    "home": [],
+    "away": []
+   },
+   "mu": true,
+   "fav": [
+    "manchester-united"
    ],
    "url": null
   },
