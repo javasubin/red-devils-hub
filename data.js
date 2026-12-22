@@ -5,7 +5,7 @@
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-22T05:04:31+09:00",
+  "updatedAt": "2026-12-22T11:09:19+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -16,7 +16,7 @@ window.HUB = {
   ],
   "matchweeks": 38,
   "source": "BBC Sport",
-  "currentMw": 16
+  "currentMw": 17
  },
  "teams": {
   "arsenal": {
@@ -49,6 +49,11 @@ window.HUB = {
    "short": "Brentford",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brentford.aa0256ca6b.svg"
   },
+  "aston-villa": {
+   "name": "Aston Villa",
+   "short": "A Villa",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/aston-villa.7462c0d498.svg"
+  },
   "newcastle-united": {
    "name": "Newcastle United",
    "short": "Newcastle",
@@ -63,11 +68,6 @@ window.HUB = {
    "name": "Chelsea",
    "short": "Chelsea",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/chelsea.b96b403b5f.svg"
-  },
-  "aston-villa": {
-   "name": "Aston Villa",
-   "short": "A Villa",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/aston-villa.7462c0d498.svg"
   },
   "afc-bournemouth": {
    "name": "Bournemouth",
@@ -11834,16 +11834,39 @@ window.HUB = {
     "name": "Aston Villa",
     "short": "A Villa"
    },
-   "status": "live",
-   "statusText": "4'",
+   "status": "post",
+   "statusText": "FT",
    "score": {
     "home": 0,
-    "away": 0
+    "away": 2
    },
-   "winner": null,
+   "winner": "away",
    "scorers": {
     "home": [],
-    "away": []
+    "away": [
+     {
+      "name": "Alysson",
+      "times": [
+       "9'",
+       "37'"
+      ],
+      "types": [
+       "goal",
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "João Gomes",
+      "times": [
+       "55'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -19036,6 +19059,30 @@ window.HUB = {
   },
   {
    "rank": 7,
+   "key": "aston-villa",
+   "name": "Aston Villa",
+   "short": "A Villa",
+   "played": 16,
+   "won": 6,
+   "drawn": 7,
+   "lost": 3,
+   "gf": 29,
+   "ga": 23,
+   "gd": 6,
+   "points": 25,
+   "form": [
+    "D",
+    "D",
+    "W",
+    "D",
+    "W",
+    "W"
+   ],
+   "zone": "",
+   "rankPrev": 9
+  },
+  {
+   "rank": 8,
    "key": "newcastle-united",
    "name": "Newcastle United",
    "short": "Newcastle",
@@ -19059,7 +19106,7 @@ window.HUB = {
    "rankPrev": 10
   },
   {
-   "rank": 8,
+   "rank": 9,
    "key": "hull-city",
    "name": "Hull City",
    "short": "Hull City",
@@ -19083,52 +19130,28 @@ window.HUB = {
    "rankPrev": 6
   },
   {
-   "rank": 9,
+   "rank": 10,
    "key": "chelsea",
    "name": "Chelsea",
    "short": "Chelsea",
    "played": 16,
    "won": 7,
-   "drawn": 3,
-   "lost": 6,
+   "drawn": 2,
+   "lost": 7,
    "gf": 30,
-   "ga": 27,
-   "gd": 3,
-   "points": 24,
+   "ga": 29,
+   "gd": 1,
+   "points": 23,
    "form": [
     "L",
     "L",
-    "L",
     "W",
     "W",
-    "D"
+    "D",
+    "L"
    ],
    "zone": "",
    "rankPrev": 8
-  },
-  {
-   "rank": 10,
-   "key": "aston-villa",
-   "name": "Aston Villa",
-   "short": "A Villa",
-   "played": 16,
-   "won": 5,
-   "drawn": 8,
-   "lost": 3,
-   "gf": 27,
-   "ga": 23,
-   "gd": 4,
-   "points": 23,
-   "form": [
-    "D",
-    "D",
-    "D",
-    "W",
-    "D",
-    "W"
-   ],
-   "zone": "",
-   "rankPrev": 9
   },
   {
    "rank": 11,
@@ -19401,9 +19424,9 @@ window.HUB = {
    "teamShort": "A Villa",
    "goals": 9,
    "assists": 1,
-   "played": 14,
-   "minutes": 1107,
-   "shots": 37
+   "played": 15,
+   "minutes": 1195,
+   "shots": 39
   },
   {
    "rank": 4,
@@ -19417,7 +19440,18 @@ window.HUB = {
    "shots": 41
   },
   {
-   "rank": 5,
+   "rank": 4,
+   "name": "Alysson",
+   "team": "aston-villa",
+   "teamShort": "A Villa",
+   "goals": 8,
+   "assists": 0,
+   "played": 15,
+   "minutes": 668,
+   "shots": 19
+  },
+  {
+   "rank": 6,
    "name": "Bruno Fernandes",
    "team": "manchester-united",
    "teamShort": "Man Utd",
@@ -19428,7 +19462,7 @@ window.HUB = {
    "shots": 56
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "O. McBurnie",
    "team": "hull-city",
    "teamShort": "Hull City",
@@ -19439,7 +19473,7 @@ window.HUB = {
    "shots": 21
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "T. Barry",
    "team": "everton",
    "teamShort": "Everton",
@@ -19450,7 +19484,7 @@ window.HUB = {
    "shots": 47
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "A. Isak",
    "team": "liverpool",
    "teamShort": "Liverpool",
@@ -19461,7 +19495,7 @@ window.HUB = {
    "shots": 42
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Evanilson",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -19472,7 +19506,7 @@ window.HUB = {
    "shots": 37
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "P. Groß",
    "team": "brighton-and-hove-albion",
    "teamShort": "Brighton",
@@ -19483,18 +19517,18 @@ window.HUB = {
    "shots": 28
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "M. Rogers",
    "team": "chelsea",
    "teamShort": "Chelsea",
    "goals": 6,
    "assists": 2,
-   "played": 15,
-   "minutes": 1333,
-   "shots": 38
+   "played": 16,
+   "minutes": 1423,
+   "shots": 41
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "K. Havertz",
    "team": "arsenal",
    "teamShort": "Arsenal",
@@ -19505,7 +19539,7 @@ window.HUB = {
    "shots": 22
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "M. Tavernier",
    "team": "afc-bournemouth",
    "teamShort": "Bournemouth",
@@ -19516,26 +19550,15 @@ window.HUB = {
    "shots": 33
   },
   {
-   "rank": 9,
-   "name": "Alysson",
-   "team": "aston-villa",
-   "teamShort": "A Villa",
-   "goals": 6,
-   "assists": 0,
-   "played": 14,
-   "minutes": 595,
-   "shots": 16
-  },
-  {
    "rank": 15,
    "name": "João Pedro",
    "team": "chelsea",
    "teamShort": "Chelsea",
    "goals": 5,
    "assists": 3,
-   "played": 6,
-   "minutes": 521,
-   "shots": 16
+   "played": 7,
+   "minutes": 549,
+   "shots": 17
   },
   {
    "rank": 15,
@@ -19643,9 +19666,9 @@ window.HUB = {
    "teamShort": "Chelsea",
    "goals": 4,
    "assists": 3,
-   "played": 15,
-   "minutes": 1323,
-   "shots": 41
+   "played": 16,
+   "minutes": 1351,
+   "shots": 44
   },
   {
    "rank": 22,
