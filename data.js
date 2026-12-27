@@ -1,11 +1,11 @@
 // ============================================================
 //  RED DEVILS HUB 데이터 — scripts/update-data.mjs 가 BBC Sport에서 생성합니다. 손으로 고치지 마세요.
-//  경기 406 · 순위표 20팀 · 득점 33명 (생성 시각은 meta.updatedAt)
+//  경기 406 · 순위표 20팀 · 득점 35명 (생성 시각은 meta.updatedAt)
 //  구조: SCHEMA.md
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2026-12-27T05:39:26+09:00",
+  "updatedAt": "2026-12-27T09:06:24+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -12205,20 +12205,41 @@ window.HUB = {
     "name": "Manchester City",
     "short": "Man City"
    },
-   "status": "live",
-   "statusText": "38'",
+   "status": "post",
+   "statusText": "FT",
    "score": {
-    "home": 0,
-    "away": 1
+    "home": 1,
+    "away": 2
    },
-   "winner": null,
+   "winner": "away",
    "scorers": {
-    "home": [],
+    "home": [
+     {
+      "name": "J. Murphy",
+      "times": [
+       "41'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
     "away": [
      {
       "name": "E. Haaland",
       "times": [
        "17'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "J. Doku",
+      "times": [
+       "44'"
       ],
       "types": [
        "goal"
@@ -19086,16 +19107,16 @@ window.HUB = {
    "won": 10,
    "drawn": 4,
    "lost": 3,
-   "gf": 33,
-   "ga": 21,
+   "gf": 34,
+   "ga": 22,
    "gd": 12,
    "points": 34,
    "form": [
     "D",
-    "D",
     "W",
     "D",
     "D",
+    "W",
     "W"
    ],
    "zone": "UEFA Champions League",
@@ -19171,7 +19192,7 @@ window.HUB = {
     "W"
    ],
    "zone": "UEFA Europa League",
-   "rankPrev": 7
+   "rankPrev": 9
   },
   {
    "rank": 6,
@@ -19195,7 +19216,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 5
+   "rankPrev": 7
   },
   {
    "rank": 7,
@@ -19219,7 +19240,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 6
+   "rankPrev": 5
   },
   {
    "rank": 8,
@@ -19243,7 +19264,7 @@ window.HUB = {
     "D"
    ],
    "zone": "",
-   "rankPrev": 9
+   "rankPrev": 6
   },
   {
    "rank": 9,
@@ -19254,20 +19275,20 @@ window.HUB = {
    "won": 7,
    "drawn": 4,
    "lost": 6,
-   "gf": 25,
-   "ga": 22,
+   "gf": 26,
+   "ga": 23,
    "gd": 3,
    "points": 25,
    "form": [
-    "D",
     "W",
     "W",
     "L",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "zone": "",
-   "rankPrev": 8
+   "rankPrev": 10
   },
   {
    "rank": 10,
@@ -19291,7 +19312,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 10
+   "rankPrev": 8
   },
   {
    "rank": 11,
@@ -19363,7 +19384,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 13
+   "rankPrev": 14
   },
   {
    "rank": 14,
@@ -19387,7 +19408,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 14
+   "rankPrev": 13
   },
   {
    "rank": 15,
@@ -19411,7 +19432,7 @@ window.HUB = {
     "W"
    ],
    "zone": "",
-   "rankPrev": 16
+   "rankPrev": 17
   },
   {
    "rank": 16,
@@ -19459,7 +19480,7 @@ window.HUB = {
     "L"
    ],
    "zone": "",
-   "rankPrev": 17
+   "rankPrev": 16
   },
   {
    "rank": 18,
@@ -19483,7 +19504,7 @@ window.HUB = {
     "D"
    ],
    "zone": "Relegation",
-   "rankPrev": 19
+   "rankPrev": 18
   },
   {
    "rank": 19,
@@ -19507,7 +19528,7 @@ window.HUB = {
     "D"
    ],
    "zone": "Relegation",
-   "rankPrev": 18
+   "rankPrev": 20
   },
   {
    "rank": 20,
@@ -19531,7 +19552,7 @@ window.HUB = {
     "L"
    ],
    "zone": "Relegation",
-   "rankPrev": 20
+   "rankPrev": 19
   }
  ],
  "scorers": [
@@ -19540,11 +19561,22 @@ window.HUB = {
    "name": "E. Haaland",
    "team": "manchester-city",
    "teamShort": "Man City",
-   "goals": 15,
-   "assists": 0,
+   "goals": 16,
+   "assists": 1,
+   "played": 17,
+   "minutes": 1520,
+   "shots": 62
+  },
+  {
+   "rank": 2,
+   "name": "N. Jackson",
+   "team": "aston-villa",
+   "teamShort": "A Villa",
+   "goals": 10,
+   "assists": 1,
    "played": 16,
-   "minutes": 1430,
-   "shots": 59
+   "minutes": 1272,
+   "shots": 41
   },
   {
    "rank": 2,
@@ -19553,20 +19585,9 @@ window.HUB = {
    "teamShort": "Leeds",
    "goals": 10,
    "assists": 1,
-   "played": 16,
-   "minutes": 1392,
-   "shots": 38
-  },
-  {
-   "rank": 3,
-   "name": "N. Jackson",
-   "team": "aston-villa",
-   "teamShort": "A Villa",
-   "goals": 9,
-   "assists": 1,
-   "played": 15,
-   "minutes": 1195,
-   "shots": 40
+   "played": 17,
+   "minutes": 1482,
+   "shots": 39
   },
   {
    "rank": 4,
@@ -19575,9 +19596,9 @@ window.HUB = {
    "teamShort": "Newcastle",
    "goals": 8,
    "assists": 3,
-   "played": 16,
-   "minutes": 1412,
-   "shots": 41
+   "played": 17,
+   "minutes": 1497,
+   "shots": 43
   },
   {
    "rank": 4,
@@ -19619,9 +19640,9 @@ window.HUB = {
    "teamShort": "Everton",
    "goals": 7,
    "assists": 2,
-   "played": 16,
-   "minutes": 1338,
-   "shots": 47
+   "played": 17,
+   "minutes": 1428,
+   "shots": 50
   },
   {
    "rank": 6,
@@ -19630,9 +19651,9 @@ window.HUB = {
    "teamShort": "Liverpool",
    "goals": 7,
    "assists": 0,
-   "played": 15,
-   "minutes": 1236,
-   "shots": 42
+   "played": 16,
+   "minutes": 1326,
+   "shots": 49
   },
   {
    "rank": 10,
@@ -19641,9 +19662,9 @@ window.HUB = {
    "teamShort": "Bournemouth",
    "goals": 6,
    "assists": 5,
-   "played": 16,
-   "minutes": 1323,
-   "shots": 37
+   "played": 17,
+   "minutes": 1350,
+   "shots": 40
   },
   {
    "rank": 10,
@@ -19652,9 +19673,9 @@ window.HUB = {
    "teamShort": "Brighton",
    "goals": 6,
    "assists": 4,
-   "played": 16,
-   "minutes": 1421,
-   "shots": 28
+   "played": 17,
+   "minutes": 1511,
+   "shots": 29
   },
   {
    "rank": 10,
@@ -19685,8 +19706,8 @@ window.HUB = {
    "teamShort": "Bournemouth",
    "goals": 6,
    "assists": 1,
-   "played": 16,
-   "minutes": 1282,
+   "played": 17,
+   "minutes": 1372,
    "shots": 33
   },
   {
@@ -19707,20 +19728,20 @@ window.HUB = {
    "teamShort": "Man City",
    "goals": 5,
    "assists": 2,
-   "played": 13,
-   "minutes": 690,
-   "shots": 22
+   "played": 14,
+   "minutes": 699,
+   "shots": 25
   },
   {
    "rank": 15,
-   "name": "K. Lewis-Potter",
-   "team": "brentford",
-   "teamShort": "Brentford",
+   "name": "C. Kostoulas",
+   "team": "brighton-and-hove-albion",
+   "teamShort": "Brighton",
    "goals": 5,
-   "assists": 1,
-   "played": 16,
-   "minutes": 1229,
-   "shots": 33
+   "assists": 2,
+   "played": 17,
+   "minutes": 1075,
+   "shots": 39
   },
   {
    "rank": 15,
@@ -19746,6 +19767,17 @@ window.HUB = {
   },
   {
    "rank": 15,
+   "name": "K. Lewis-Potter",
+   "team": "brentford",
+   "teamShort": "Brentford",
+   "goals": 5,
+   "assists": 1,
+   "played": 17,
+   "minutes": 1301,
+   "shots": 33
+  },
+  {
+   "rank": 15,
    "name": "J. Mateta",
    "team": "crystal-palace",
    "teamShort": "C Palace",
@@ -19754,6 +19786,28 @@ window.HUB = {
    "played": 8,
    "minutes": 493,
    "shots": 17
+  },
+  {
+   "rank": 15,
+   "name": "J. Hinshelwood",
+   "team": "brighton-and-hove-albion",
+   "teamShort": "Brighton",
+   "goals": 5,
+   "assists": 0,
+   "played": 11,
+   "minutes": 509,
+   "shots": 21
+  },
+  {
+   "rank": 15,
+   "name": "J. Maddison",
+   "team": "tottenham-hotspur",
+   "teamShort": "Spurs",
+   "goals": 5,
+   "assists": 0,
+   "played": 12,
+   "minutes": 645,
+   "shots": 21
   },
   {
    "rank": 15,
@@ -19767,29 +19821,29 @@ window.HUB = {
    "shots": 38
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "D. Gómez",
    "team": "brighton-and-hove-albion",
    "teamShort": "Brighton",
    "goals": 4,
    "assists": 4,
-   "played": 16,
-   "minutes": 1351,
+   "played": 17,
+   "minutes": 1422,
    "shots": 47
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "M. Belloumi",
    "team": "hull-city",
    "teamShort": "Hull City",
    "goals": 4,
    "assists": 3,
-   "played": 15,
-   "minutes": 1078,
-   "shots": 38
+   "played": 16,
+   "minutes": 1165,
+   "shots": 40
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "J. Rudoni",
    "team": "coventry-city",
    "teamShort": "Coventry",
@@ -19800,7 +19854,7 @@ window.HUB = {
    "shots": 26
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "C. Palmer",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -19811,29 +19865,18 @@ window.HUB = {
    "shots": 44
   },
   {
-   "rank": 22,
-   "name": "C. Kostoulas",
-   "team": "brighton-and-hove-albion",
-   "teamShort": "Brighton",
-   "goals": 4,
-   "assists": 2,
-   "played": 16,
-   "minutes": 1004,
-   "shots": 35
-  },
-  {
-   "rank": 22,
+   "rank": 25,
    "name": "Rodrigo Muniz",
    "team": "fulham",
    "teamShort": "Fulham",
    "goals": 4,
    "assists": 1,
-   "played": 14,
-   "minutes": 588,
+   "played": 15,
+   "minutes": 678,
    "shots": 20
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "D. Ndoye",
    "team": "nottingham-forest",
    "teamShort": "N Forest",
@@ -19844,18 +19887,18 @@ window.HUB = {
    "shots": 31
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "K. Dewsbury-Hall",
    "team": "everton",
    "teamShort": "Everton",
    "goals": 4,
    "assists": 1,
-   "played": 16,
-   "minutes": 1412,
-   "shots": 39
+   "played": 17,
+   "minutes": 1502,
+   "shots": 40
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "E. Emegha",
    "team": "chelsea",
    "teamShort": "Chelsea",
@@ -19866,37 +19909,37 @@ window.HUB = {
    "shots": 11
   },
   {
-   "rank": 22,
-   "name": "J. Maddison",
-   "team": "tottenham-hotspur",
-   "teamShort": "Spurs",
-   "goals": 4,
-   "assists": 0,
-   "played": 11,
-   "minutes": 571,
-   "shots": 18
-  },
-  {
-   "rank": 22,
+   "rank": 25,
    "name": "N. Okafor",
    "team": "leeds-united",
    "teamShort": "Leeds",
    "goals": 4,
    "assists": 0,
-   "played": 13,
-   "minutes": 744,
-   "shots": 19
+   "played": 14,
+   "minutes": 772,
+   "shots": 20
   },
   {
-   "rank": 22,
+   "rank": 25,
    "name": "K. Schade",
    "team": "brentford",
    "teamShort": "Brentford",
    "goals": 4,
    "assists": 0,
+   "played": 17,
+   "minutes": 1042,
+   "shots": 29
+  },
+  {
+   "rank": 25,
+   "name": "Y. Ayari",
+   "team": "brighton-and-hove-albion",
+   "teamShort": "Brighton",
+   "goals": 4,
+   "assists": 0,
    "played": 16,
-   "minutes": 1011,
-   "shots": 28
+   "minutes": 1055,
+   "shots": 35
   }
  ]
 };
