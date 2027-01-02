@@ -1,11 +1,11 @@
 // ============================================================
 //  RED DEVILS HUB 데이터 — scripts/update-data.mjs 가 BBC Sport에서 생성합니다. 손으로 고치지 마세요.
-//  경기 406 · 순위표 20팀 · 득점 25명 (생성 시각은 meta.updatedAt)
+//  경기 406 · 순위표 20팀 · 득점 26명 (생성 시각은 meta.updatedAt)
 //  구조: SCHEMA.md
 // ============================================================
 window.HUB = {
  "meta": {
-  "updatedAt": "2027-01-02T03:44:35+09:00",
+  "updatedAt": "2027-01-02T09:16:10+09:00",
   "season": "2026-27",
   "seasonStart": "2026-08-01",
   "seasonEnd": "2027-05-31",
@@ -34,15 +34,15 @@ window.HUB = {
    "short": "Brighton",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/brighton-and-hove-albion.4522a78440.svg"
   },
-  "liverpool": {
-   "name": "Liverpool",
-   "short": "Liverpool",
-   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/liverpool.34999937ef.svg"
-  },
   "leeds-united": {
    "name": "Leeds United",
    "short": "Leeds",
    "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/leeds-united.6eb48daff9.svg"
+  },
+  "liverpool": {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "badge": "https://static.files.bbci.co.uk/core/website/assets/static/sport/football/liverpool.34999937ef.svg"
   },
   "brentford": {
    "name": "Brentford",
@@ -13138,13 +13138,58 @@ window.HUB = {
     "name": "Everton",
     "short": "Everton"
    },
-   "status": "pre",
-   "statusText": "Scheduled",
-   "score": null,
-   "winner": null,
+   "status": "post",
+   "statusText": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "winner": "home",
    "scorers": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "name": "N. Okafor",
+      "times": [
+       "9'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "S. Longstaff",
+      "times": [
+       "24'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     },
+     {
+      "name": "D. Calvert-Lewin",
+      "times": [
+       "45'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ],
+    "away": [
+     {
+      "name": "C. Alcaraz",
+      "times": [
+       "80'"
+      ],
+      "types": [
+       "goal"
+      ],
+      "type": "goal"
+     }
+    ]
    },
    "mu": false,
    "fav": [],
@@ -19606,6 +19651,30 @@ window.HUB = {
   },
   {
    "rank": 4,
+   "key": "leeds-united",
+   "name": "Leeds United",
+   "short": "Leeds",
+   "played": 19,
+   "won": 9,
+   "drawn": 6,
+   "lost": 4,
+   "gf": 30,
+   "ga": 15,
+   "gd": 15,
+   "points": 33,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "L",
+    "W",
+    "W"
+   ],
+   "zone": "UEFA Champions League",
+   "rankPrev": 5
+  },
+  {
+   "rank": 5,
    "key": "liverpool",
    "name": "Liverpool",
    "short": "Liverpool",
@@ -19625,32 +19694,8 @@ window.HUB = {
     "D",
     "W"
    ],
-   "zone": "UEFA Champions League",
-   "rankPrev": 4
-  },
-  {
-   "rank": 5,
-   "key": "leeds-united",
-   "name": "Leeds United",
-   "short": "Leeds",
-   "played": 18,
-   "won": 8,
-   "drawn": 6,
-   "lost": 4,
-   "gf": 27,
-   "ga": 14,
-   "gd": 13,
-   "points": 30,
-   "form": [
-    "L",
-    "W",
-    "D",
-    "W",
-    "L",
-    "W"
-   ],
    "zone": "UEFA Europa League",
-   "rankPrev": 5
+   "rankPrev": 4
   },
   {
    "rank": 6,
@@ -19849,21 +19894,21 @@ window.HUB = {
    "key": "everton",
    "name": "Everton",
    "short": "Everton",
-   "played": 18,
+   "played": 19,
    "won": 4,
    "drawn": 7,
-   "lost": 7,
-   "gf": 18,
-   "ga": 25,
-   "gd": -7,
+   "lost": 8,
+   "gf": 19,
+   "ga": 28,
+   "gd": -9,
    "points": 19,
    "form": [
-    "L",
     "D",
     "L",
     "L",
     "L",
-    "D"
+    "D",
+    "L"
    ],
    "zone": "",
    "rankPrev": 14
@@ -20030,11 +20075,11 @@ window.HUB = {
    "name": "D. Calvert-Lewin",
    "team": "leeds-united",
    "teamShort": "Leeds",
-   "goals": 11,
-   "assists": 1,
-   "played": 18,
-   "minutes": 1549,
-   "shots": 40
+   "goals": 12,
+   "assists": 2,
+   "played": 19,
+   "minutes": 1639,
+   "shots": 45
   },
   {
    "rank": 3,
@@ -20131,9 +20176,9 @@ window.HUB = {
    "teamShort": "Everton",
    "goals": 7,
    "assists": 2,
-   "played": 18,
-   "minutes": 1439,
-   "shots": 50
+   "played": 19,
+   "minutes": 1484,
+   "shots": 51
   },
   {
    "rank": 8,
@@ -20288,6 +20333,17 @@ window.HUB = {
    "played": 13,
    "minutes": 662,
    "shots": 21
+  },
+  {
+   "rank": 18,
+   "name": "N. Okafor",
+   "team": "leeds-united",
+   "teamShort": "Leeds",
+   "goals": 5,
+   "assists": 0,
+   "played": 16,
+   "minutes": 903,
+   "shots": 24
   }
  ]
 };
